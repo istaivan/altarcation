@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "GkfkbWA8P0A=",
+  "success": true,
+  "projectFilePath": "D:\\Dps phaser projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\csharp\\Bestiary.csproj",
+  "expectedPackageFiles": [
+    "D:\\toolchains\\nuget-packages\\microsoft.net.illink.tasks\\10.0.14\\microsoft.net.illink.tasks.10.0.14.nupkg.sha512",
+    "D:\\toolchains\\nuget-packages\\microsoft.net.sdk.webassembly.pack\\10.0.14\\microsoft.net.sdk.webassembly.pack.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

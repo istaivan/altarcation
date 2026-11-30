@@ -1,0 +1,282 @@
+solid gothic_runestone
+  facet normal 0.00000 0.00000 -1.00000
+    outer loop
+      vertex -0.55000 0.00000 -0.31000
+      vertex -0.55000 0.36000 -0.31000
+      vertex 0.55000 0.36000 -0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 -1.00000
+    outer loop
+      vertex -0.55000 0.00000 -0.31000
+      vertex 0.55000 0.36000 -0.31000
+      vertex 0.55000 0.00000 -0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 1.00000
+    outer loop
+      vertex -0.55000 0.00000 0.31000
+      vertex 0.55000 0.00000 0.31000
+      vertex 0.55000 0.36000 0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 1.00000
+    outer loop
+      vertex -0.55000 0.00000 0.31000
+      vertex 0.55000 0.36000 0.31000
+      vertex -0.55000 0.36000 0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 0.00000
+    outer loop
+      vertex -0.55000 0.00000 -0.31000
+      vertex 0.55000 0.00000 -0.31000
+      vertex 0.55000 0.00000 0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 0.00000
+    outer loop
+      vertex -0.55000 0.00000 -0.31000
+      vertex 0.55000 0.00000 0.31000
+      vertex -0.55000 0.00000 0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex -0.55000 0.36000 -0.31000
+      vertex -0.55000 0.36000 0.31000
+      vertex 0.55000 0.36000 0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex -0.55000 0.36000 -0.31000
+      vertex 0.55000 0.36000 0.31000
+      vertex 0.55000 0.36000 -0.31000
+    endloop
+  endfacet
+  facet normal -1.00000 0.00000 0.00000
+    outer loop
+      vertex -0.55000 0.00000 -0.31000
+      vertex -0.55000 0.00000 0.31000
+      vertex -0.55000 0.36000 0.31000
+    endloop
+  endfacet
+  facet normal -1.00000 0.00000 0.00000
+    outer loop
+      vertex -0.55000 0.00000 -0.31000
+      vertex -0.55000 0.36000 0.31000
+      vertex -0.55000 0.36000 -0.31000
+    endloop
+  endfacet
+  facet normal 1.00000 0.00000 0.00000
+    outer loop
+      vertex 0.55000 0.00000 -0.31000
+      vertex 0.55000 0.36000 -0.31000
+      vertex 0.55000 0.36000 0.31000
+    endloop
+  endfacet
+  facet normal 1.00000 0.00000 0.00000
+    outer loop
+      vertex 0.55000 0.00000 -0.31000
+      vertex 0.55000 0.36000 0.31000
+      vertex 0.55000 0.00000 0.31000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 -1.00000
+    outer loop
+      vertex -0.42000 0.35000 -0.14000
+      vertex -0.42000 2.15000 -0.14000
+      vertex 0.42000 2.15000 -0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 -1.00000
+    outer loop
+      vertex -0.42000 0.35000 -0.14000
+      vertex 0.42000 2.15000 -0.14000
+      vertex 0.42000 0.35000 -0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 1.00000
+    outer loop
+      vertex -0.42000 0.35000 0.14000
+      vertex 0.42000 0.35000 0.14000
+      vertex 0.42000 2.15000 0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 0.00000 1.00000
+    outer loop
+      vertex -0.42000 0.35000 0.14000
+      vertex 0.42000 2.15000 0.14000
+      vertex -0.42000 2.15000 0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 0.00000
+    outer loop
+      vertex -0.42000 0.35000 -0.14000
+      vertex 0.42000 0.35000 -0.14000
+      vertex 0.42000 0.35000 0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 0.00000
+    outer loop
+      vertex -0.42000 0.35000 -0.14000
+      vertex 0.42000 0.35000 0.14000
+      vertex -0.42000 0.35000 0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex -0.42000 2.15000 -0.14000
+      vertex -0.42000 2.15000 0.14000
+      vertex 0.42000 2.15000 0.14000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex -0.42000 2.15000 -0.14000
+      vertex 0.42000 2.15000 0.14000
+      vertex 0.42000 2.15000 -0.14000
+    endloop
+  endfacet
+  facet normal -1.00000 0.00000 0.00000
+    outer loop
+      vertex -0.42000 0.35000 -0.14000
+      vertex -0.42000 0.35000 0.14000
+      vertex -0.42000 2.15000 0.14000
+    endloop
+  endfacet
+  facet normal -1.00000 0.00000 0.00000
+    outer loop
+      vertex -0.42000 0.35000 -0.14000
+      vertex -0.42000 2.15000 0.14000
+      vertex -0.42000 2.15000 -0.14000
+    endloop
+  endfacet
+  facet normal 1.00000 0.00000 0.00000
+    outer loop
+      vertex 0.42000 0.35000 -0.14000
+      vertex 0.42000 2.15000 -0.14000
+      vertex 0.42000 2.15000 0.14000
+    endloop
+  endfacet
+  facet normal 1.00000 0.00000 0.00000
+    outer loop
+      vertex 0.42000 0.35000 -0.14000
+      vertex 0.42000 2.15000 0.14000
+      vertex 0.42000 0.35000 0.14000
+    endloop
+  endfacet
+  facet normal -0.59756 -0.53465 -0.59756
+    outer loop
+      vertex 0.38000 2.15000 0.00000
+      vertex 0.00000 2.15000 0.38000
+      vertex 0.00000 2.53000 0.04000
+    endloop
+  endfacet
+  facet normal -0.59756 -0.53465 -0.59756
+    outer loop
+      vertex 0.38000 2.15000 0.00000
+      vertex 0.00000 2.53000 0.04000
+      vertex 0.04000 2.53000 0.00000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex 0.00000 2.15000 0.00000
+      vertex 0.00000 2.15000 0.38000
+      vertex 0.38000 2.15000 0.00000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 0.00000
+    outer loop
+      vertex 0.00000 2.53000 0.00000
+      vertex 0.04000 2.53000 0.00000
+      vertex 0.00000 2.53000 0.04000
+    endloop
+  endfacet
+  facet normal 0.59756 -0.53465 -0.59756
+    outer loop
+      vertex 0.00000 2.15000 0.38000
+      vertex -0.38000 2.15000 0.00000
+      vertex -0.04000 2.53000 0.00000
+    endloop
+  endfacet
+  facet normal 0.59756 -0.53465 -0.59756
+    outer loop
+      vertex 0.00000 2.15000 0.38000
+      vertex -0.04000 2.53000 0.00000
+      vertex 0.00000 2.53000 0.04000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 -0.00000
+    outer loop
+      vertex 0.00000 2.15000 0.00000
+      vertex -0.38000 2.15000 0.00000
+      vertex 0.00000 2.15000 0.38000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 0.00000
+    outer loop
+      vertex 0.00000 2.53000 0.00000
+      vertex 0.00000 2.53000 0.04000
+      vertex -0.04000 2.53000 0.00000
+    endloop
+  endfacet
+  facet normal 0.59756 -0.53465 0.59756
+    outer loop
+      vertex -0.38000 2.15000 0.00000
+      vertex -0.00000 2.15000 -0.38000
+      vertex -0.00000 2.53000 -0.04000
+    endloop
+  endfacet
+  facet normal 0.59756 -0.53465 0.59756
+    outer loop
+      vertex -0.38000 2.15000 0.00000
+      vertex -0.00000 2.53000 -0.04000
+      vertex -0.04000 2.53000 0.00000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex 0.00000 2.15000 0.00000
+      vertex -0.00000 2.15000 -0.38000
+      vertex -0.38000 2.15000 0.00000
+    endloop
+  endfacet
+  facet normal -0.00000 -1.00000 0.00000
+    outer loop
+      vertex 0.00000 2.53000 0.00000
+      vertex -0.04000 2.53000 0.00000
+      vertex -0.00000 2.53000 -0.04000
+    endloop
+  endfacet
+  facet normal -0.59756 -0.53465 0.59756
+    outer loop
+      vertex -0.00000 2.15000 -0.38000
+      vertex 0.38000 2.15000 -0.00000
+      vertex 0.04000 2.53000 -0.00000
+    endloop
+  endfacet
+  facet normal -0.59756 -0.53465 0.59756
+    outer loop
+      vertex -0.00000 2.15000 -0.38000
+      vertex 0.04000 2.53000 -0.00000
+      vertex -0.00000 2.53000 -0.04000
+    endloop
+  endfacet
+  facet normal 0.00000 1.00000 0.00000
+    outer loop
+      vertex 0.00000 2.15000 0.00000
+      vertex 0.38000 2.15000 -0.00000
+      vertex -0.00000 2.15000 -0.38000
+    endloop
+  endfacet
+  facet normal 0.00000 -1.00000 -0.00000
+    outer loop
+      vertex 0.00000 2.53000 0.00000
+      vertex -0.00000 2.53000 -0.04000
+      vertex 0.04000 2.53000 -0.00000
+    endloop
+  endfacet
+endsolid gothic_runestone

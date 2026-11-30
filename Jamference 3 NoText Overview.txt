@@ -1,0 +1,184 @@
+ONE WEEK  ·  ONE THEME  ·  ONE RESTRICTION
+
+Welcome to Jamference
+Jamference is a game jam built around one idea: making games with AI, out in the open. You get a theme up front, a surprise restriction at the starting bell, and one week to ship something playable. The week after that, everyone plays and rates what everyone else made.
+
+JAM + INFERENCE = JAMFERENCE
+
+Everyone starts from the same two prompts and ends up somewhere completely different. That's the fun part. Build solo, build with friends, build with a model in the loop. As long as something playable exists at the deadline, you're in.
+
+The full week is there to make it easier to take part, not a bar you have to clear. Your game can be one prompt or a full week of work, a tiny toy or something huge. Just make something fun. New to jams? This is a good one to start with.
+
+Join the Discord server if you have questions, want to hear the restriction the moment it drops, or just want to hang out with the other jammers.
+
+Theme and restriction
+THEME
+
+Great Works of Art
+
+RESTRICTION
+
+No Text
+
+This time the jam is a gallery. Pick a painting, a print, a sculpture, a tapestry, a whole movement, and build a game around it.
+
+The dream: games that look like they walked straight out of a museum. A platformer painted in the swirling brushstrokes of The Starry Night. A puzzle game cut from Hokusai's woodblock waves. A roguelike crawling through the margins of a medieval illuminated manuscript. A pointillist shooter built one Seurat dot at a time. Borrow a great artist's style and make it playable.
+
+But any take on great works of art is fair game: a heist in a gallery after dark, a restorer fixing a ruined fresco, a portrait that keeps changing when you look away, a game about the artist rather than the art. The theme is a launchpad, not a leash. Nobody is checking your homework against a definition.
+
+A NOTE ON PUBLIC DOMAIN
+
+If you put an actual artwork in your game (the image itself, a scan, a crop, a texture made from it), it needs to be in the public domain. A good rule of thumb: if it was made before 1923, you are very likely fine. Mona Lisa, The Starry Night, The Great Wave, Girl with a Pearl Earring, The Garden of Earthly Delights: all yours to use.
+
+Styles are different. Nobody owns cubism or surrealism, so you can make your game look like a Picasso or a Magritte. Just don't drop the newer paintings themselves into your game. When in doubt, check, and credit the original artwork on your page either way.
+
+RESTRICTION: NO TEXT
+
+Your game can't show any text. No menus with words, no dialogue boxes, no tutorial pop-ups, no labels. Everything the player needs to know has to come across through art, animation, icons, sound and how the game plays.
+
+There are two small exceptions. First, controls: a key prompt or an on-screen button can say Space, E or WASD. Labels only, never explanations, so no "Press Space to jump". Second, your game's title or logo can appear, for example on a title screen. Ideally, though, keep text to a minimum: show the controls with icons, or let players work them out.
+
+Speech is fine. Voice acting, a narrator, characters chattering, AI generated voices: all allowed, as long as none of it shows up on screen as written words. That means no subtitles either.
+
+This is about the game itself. Your itch.io page can have as much text as you like.
+
+And unlike the theme, the restriction is mandatory.
+
+Two weeks, two jobs
+WEEK 01
+
+Build week
+
+The restriction drops at the open. Seven days to make and submit. Submissions close hard at the deadline, and whatever is uploaded then is what gets played.
+
+WEEK 02
+
+Rating week
+
+Everyone plays everyone. Score the four categories, leave people some real feedback, and the averages decide it at the end of the week.
+
+Ratings
+Four categories, weighted equally. The four scores are averaged, and the highest average wins.
+
+Fun
+
+Was the game actually good to play? This is the one that matters most, because it is the whole point of making games.
+
+AI use
+
+How was AI used in making the game, or inside the game itself? Interesting, ambitious, well judged use scores higher than sheer volume of tool calls.
+
+Polish
+
+How well does the whole thing come together? Art, audio, animation and feel: the sense that every piece was built for the others.
+
+Theme
+
+How was the theme used in making the game? Clever or unexpected takes score higher than the obvious one, but it should be clear to a player how the theme shaped what you built.
+
+Rate generously and rate honestly. Everyone here shipped something in a week.
+
+Rules
+1  AI must be part of the build  REQUIRED
+
+This is the rule that defines the jam. AI has to be genuinely involved somewhere: code, art, audio, writing, level generation, design ideation, or as a live system inside the game itself. "I used it for a variable name" does not count; we are looking for AI doing real work. Tell us what you used and where.
+
+2  The restriction is mandatory  REQUIRED
+
+The theme is optional inspiration. The restriction is not. Incorporate it, and be ready to explain how in a sentence.
+
+3  Build it during the jam week
+
+Games must be made inside the one week build window. Existing projects, prototypes you have been sitting on, and last month's abandoned build are not eligible.
+
+4  Reused assets are fine if they are yours to reuse
+
+Your own libraries, your own engine, your own tooling, licensed asset packs, AI generated assets are all allowed. Just make sure you have the right to use them, and credit anything that needs crediting. Any artwork you use directly must be in the public domain (roughly, made before 1923).
+
+5  Keep it broadly safe for everyone
+
+No NSFW content, targeted harassment, or hate. If your game contains anything intense, such as horror, gore, flashing imagery or heavy themes, flag it clearly on your submission page.
+
+6  Be nice
+
+This is a place to make games and have fun.  Give constructive feedback and don't bash anyone for how they use AI.
+
+7  Disclose your team
+
+Solo, duo, or squad, all fine. Just list who did what, and say so if you are contributing to more than one entry.
+
+Any game that does not follow the rules may be removed from the jam without warning.
+
+FAQ
+Do I have to follow the theme?
+"Great Works of Art" is there to spark ideas. Only the restriction is compulsory. Skipping it will not disqualify you, but Theme is one of the four rating categories, so a game that ignores it will score lower there.
+
+Can I put a famous painting directly in my game?
+Yes, if it is in the public domain. Roughly, that means it was made before 1923. Credit the artwork and the artist on your page.
+
+Can I make my game look like a newer artist's work?
+Go for it. Art styles and movements are free for everyone. You just can't use the newer artworks themselves.
+
+Which AI tools can I use?
+Any of them. Coding assistants, image and audio models, agents, local models, whatever you have got. Combine them freely.
+
+Do I need to disclose which tools I used?
+Yes, briefly, on your submission. No essay required; a short list of tools and what each one did is plenty.
+
+Can I build a game about AI instead of using AI?
+You can do both, and plenty of people will. But rule 1 still stands: AI has to be part of how the thing got made or how it runs.
+
+What engine can I use?
+Whatever you are fastest in. Unity, Godot, Unreal, Bevy, plain HTML and JavaScript, Twine, a spreadsheet with delusions of grandeur. No restrictions.
+
+What kind of game can I make?
+Any genre, any platform. Web builds get played the most, so if you want ratings, a browser version helps enormously.
+
+Does my game have to be playable in the browser?
+It is recommended but not required. A web build gets played and rated far more than a download, because most people rating are clicking through a long list of entries. If you can only ship a downloadable build, that is still a valid entry.
+
+Can I submit more than one entry?
+Yes. Each one is judged on its own merits, and each needs its own submission page.
+
+Can I keep working on it during rating week?
+Bug fixes are fine, and encouraged if something is broken enough to block play. Adding features, content or art is not, because everyone should be rated on the same build. Keep the deadline version playable all week and label any post jam version clearly.
+
+How is the winner decided?
+Fun, AI use, Polish and Theme are averaged into a single score. Highest average takes it.
+
+I missed the deadline. Now what?
+Get in touch in the Discord or the jam community tab as soon as you can. Late submissions are handled case by case; the earlier you say something, the more we can do.
+
+Is there a prize?
+Bragging rights, a leaderboard, and a pile of games that did not exist a fortnight ago. The real prize is finding out what you can ship in a week with AI riding shotgun.
+
+When is the next one?
+We will be hosting jams every two weeks.  Keep an eye out for the next one!
+
+GROKS SIDE BAR CONVERSATION: 
+
+I have a game jam on itch.io where the primary is "great work(s) of Art" and secondarily "No Text" where i intend to hamfistedly do voice audio for simple command reference buttons like "E to interact" and so i will be voice-acting into AI. what is a perhaps massive work of art -where- its old enough to be public domain, Renowned enough to be a great work of art, but in potential 3D terms has enough animals or figures in it like sculpture that i could theoretically pretend that its large enough to be like a D&D level yet at the same time i can do voice acting where diverse NPCs are like the statuary
+
+Thought for 54s
+The Great Altar of Zeus at Pergamon (Pergamon Altar) is an outstanding match for what you’re describing.⁠Wikipedia
+
+Why it fits
+Public domain: Hellenistic, built ~180–160 BCE under Eumenes II. Fully free to use, reference, or stylize.
+Renowned great work: One of the masterpieces of Hellenistic sculpture (sometimes listed among ancient wonders). Famous for its high-relief Gigantomachy frieze depicting the cosmic battle of the Olympian gods vs. the Giants. Reconstructed in the Pergamon Museum in Berlin; heavily studied and iconic in art history.
+Massive scale suitable for a D&D-style level: The structure is roughly 36 m wide × 33–34 m deep, with a grand staircase nearly 20 m wide. The main frieze runs ~113 m long and is 2.3 m high, wrapping the exterior of the podium. You can treat the whole thing as an explorable platform/temple complex: stairs as the main approach, colonnaded upper level and courtyard, side walls as combat zones or “rooms,” and the frieze figures as interactive elements. It feels like a monumental outdoor arena or multi-tiered dungeon level rather than a single statue.
+Plenty of figures + animals for diverse NPCs: Over 100 larger-than-life figures (gods and giants). Giants are highly varied—many have snake legs, some have animal heads/paws/features (lions, etc.), others more humanoid or armored. Animals and mythical creatures appear throughout: lions (e.g., Rhea/Cybele riding one), horses (chariots, the quadriga of the four winds with Hera), dogs (Artemis’s), eagles, snakes, plus roof sculptures that included lion-griffins, centaurs, and more. Distinct personalities ready for voice acting: Zeus hurling thunderbolts, Athena, Artemis, Apollo, Hera, Ares, Hecate, sea gods (Oceanus, Nereus, Triton, Amphitrite), various named giants, Gaia rising, Nike, etc. Perfect for “statuary that talks” or spirits trapped in the stone—diverse voices, tones, and attitudes.⁠Asiaminor.ehw
+You could hamfistedly voice simple interactions (“E to interact,” “Press space to climb,” etc.) as the statues themselves or as residual divine/monstrous presence. The “no text” constraint works cleanly because the figures already have strong visual identities.
+
+There are high-quality photos, plaster casts, and even detailed 3D scans/models of the reconstruction and individual panels available for reference (some via museum digitization projects and Scan the World-style archives).
+
+The Pergamon Altar (article) | Hellenistic | Khan Academy
+The Pergamon Altar (article) | Hellenistic | Khan Academy
+EXTREME HELLENISM: THE PERGAMON ALTAR – The Higher Inquiètude
+Strong alternatives
+Trajan’s Column (113 CE, fully public domain): Extremely famous Roman monument. Spiral narrative frieze ~190 m long with over 2,600 figures (soldiers, civilians, horses). The tall column + spiral path makes a natural vertical “tower” level. Mostly human military figures (less animal/fantastical variety than Pergamon), but tons of distinct characters for voices. Great if you want a more grounded war narrative.⁠Khanacademy
+Lion Hunt of Ashurbanipal (Assyrian palace reliefs, ~645–635 BCE, public domain): Renowned for powerful, realistic animal depictions. Dozens of lions plus the king, hunters, horses, dogs, and attendants across multiple panels. The palace walls or a sequence of rooms can form a level. Excellent if you specifically want lots of animal NPCs/enemies alongside human figures.⁠Wikipedia
+Hieronymus Bosch’s The Garden of Earthly Delights (c. 1490–1510, public domain): Not sculpture, but a massive, densely populated painting overflowing with humans, real animals (elephants, giraffes, birds, etc.), and bizarre hybrid creatures across Eden / the garden / Hell. You could treat panels or vignettes as zones of a surreal level and voice the figures as NPCs. Fits the “great work of art” theme extremely well if you’re open to painting-to-3D stylization rather than pure sculpture.
+Pergamon Altar is the cleanest single “massive sculptural work” that gives you a built environment, a huge cast of distinct humanoid + animal-featured figures, and clear public-domain status. It maps naturally onto a game level where the statues are the population.
+
+=-=-=-=-=-=-=DOUGLAS'S GUIDELINES (INITIAL ONES) ARE BELOW =-=-=-=-=-=-=-=-=-=
+GROK SIDEBAR CONVERSATION:

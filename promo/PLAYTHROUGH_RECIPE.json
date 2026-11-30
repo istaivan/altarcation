@@ -1,0 +1,33 @@
+{
+  "game": "ALTARCATION: Return to Temple Gyro-Nam",
+  "slug": "Altarcation",
+  "version": "2.00",
+  "recorder": "tools/record_take.mjs",
+  "utility": "D:/DPS Playthrough Utility",
+  "fps": 30,
+  "durationSec": 300,
+  "viewport": { "width": 1280, "height": 720 },
+  "musicHud": ["#music-hud"],
+  "musicRule": "Strict No-Text jam bar (icons, sliders, Spotify/SoundCloud/Tidal/Amazon/Apple buttons); 12/59 distinct Douglas P. Stoothoff MP3s synced 1:1 with musicManager.slot and mixed at -16 LUFS.",
+  "pilotMode": "fps_raycaster_3d_threejs",
+  "waypoints": 12,
+  "showcases": [
+    "Ring 5 Göbekli Tepe + [H] CHOROS Voice Medallion (zero-text waveform + pictograms + queue pips)",
+    "Ring 4 Knossos + Minoan Horns STL + articulated 3D traps",
+    "Ring 3 Nineveh + Khorsabad Lamassu STL + weapon cycling & Lion Hunt combat",
+    "Ring 2 Babylon Ishtar Gate + Rebus Medallion door-wants progression",
+    "Ring 3 Pergamon + live [V] 3-mode visual look switch (Relief -> Pop-Up -> Voxel)",
+    "Ring 1 Parthenon + Oracle Tripod STL + Prism Mirror Beam traps",
+    "Ring 0 Olympia Temple of Zeus (407 DXF columns, Altar Brazier STL, Geryon combat)",
+    "West Quarter Hades Underworld + Medusa Totems",
+    "North/South Quarters Olympus Sky-Islands + Sun Orrery + Agon Stadium",
+    "Northwest Gutthiuda Gothic Quarter (Runestones STL) + [K] Eightfold Chronicle Wheel (64 seals)",
+    "Title Screen with hand-written WAT Lyre-String Pluck copyright wave",
+    "Pictographic Briefing Deck (Controls, Rebus, 18-Tongue Spoken Linecount) + High-Score Sigil Table"
+  ],
+  "storeArt": {
+    "cattyY8ItchGameJolt": "promo/v2.00/ (39+ images + contact_sheet_v2.00.jpg, PACK PASS)",
+    "steam": "promo/v2.00/steam/ (9 Steam capsules/hero/bg + 6x 1920x1080 screenshots)"
+  },
+  "replayCmd": "python \"D:/dps phaser projects/tools/gentle.py\" run --preset test --release --deadline 1800 -- node tools/record_take.mjs"
+}

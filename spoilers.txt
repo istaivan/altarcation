@@ -1,0 +1,799 @@
+ALTARCATION — Return to Temple Gyro-Nam            SPOILERS: for the developer only. Never shipped on the glass.
+(c) 2026 Douglas P. Stoothoff.                      Version 2.00. Keep this file current with every new cue.
+
+NEW IN v2.00 (RALLY 1 — CHOROS VOCAL FLOW + 32 3D MODELS + 32 3D TRAPS + EIGHTFOLD CHRONICLE):
+  - [H] Echo / Hint: replays the last narrator/NPC voice line (or speaks the next objective hint) and pins the
+    gold radar nudge arrow without overlapping speech.
+  - [Backspace]: cleanly interrupts and advances the active speech line.
+  - [K] Eightfold Chronicle Wheel: opens/closes the zero-text radial wheel of 8 Acts x 8 Milestones = 64 Chronicle
+    seals across all 23 works and 5 realms (strictly pictographic, zero prose text).
+  - CHOROS Voice Medallion (top-center pill): appears ONLY while a foreground speaker is talking — shows speaker
+    role/people sigil (color-coded: gold=Narrator, teal=NPC, violet=Oracle, coral=Warning, ice=Music), live 7-bar
+    WebAudio AnalyserNode waveform, up to 3 universal pictograms, and remaining queue pips. Off-screen spatial cries
+    paint directional acoustic chevrons on the left/right edges.
+  - 32 cultural 3D environment models (including 8 load-bearing polyasset STL hero meshes + Rust WASM arches) and
+    32 passive/hostile articulated 3D traps (C++ WASM pendulum/saw/spring/beam physics; hostile traps hurt foes too).
+
+The jam forbids text, so everything below is told to the player only by pictures, sound, voice, and how the
+world behaves. This file says what each of those cues MEANS, so nobody has to reverse-engineer the game.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE WHOLE GAME AT A GLANCE — a standing section. Rewrite it at every release so it is true of that release.
+(As of v1.56, plus the v1.64 and v1.60 sections just below it. The dated sections are the detail, newest first; ROADMAP.md
+has the builder's rundown.)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+WHO YOU ARE. A hoplite of 404 BCE, one of four heroes chosen by picture on the title. The beasts have walked
+out of eighteen great works of art, and Zeus sits at the centre of them in his temple at Olympia.
+
+HOW TO WIN, IN ONE BREATH. Read every door, stand in every work, do the deed each quarter asks, then stand
+at Zeus' golden footstool (in sight of it) and press E. Twenty-nine things: six doors and twenty-three works.
+Five of the works are not done by a footstep. Hades: free Theseus, or stand in the hound's hall. The March:
+the cairn above the sea. Olympus: the summit hall, highest of the climb. The games ground: the race in armour, out and
+back before the water. The Goths: the sixteenth beat, which shuts the storm. The pause screen is a map of
+them; a strip of wax above the status bar stamps each one as it is done.
+
+THE WALKTHROUGH (every ring: find the key coin, press E at the ring's medallions in the order its gold door
+shows, then E on the door; friendly people point at the next medallion):
+  1. RING 5, the start (north road, Göbekli Tepe). Works: Göbekli Tepe N, Jericho E, Cashtal yn Ard S, Ur W.
+     Key: the TOWER coin beside Jericho's tower. Door: north end of the west side. Order: lyre, cairn, tower, fox.
+     Here too: Ea-nasir in Ur (the copper errand begins with him), the belly-bow a few steps from the start,
+     and the three time gates in the outer wall (east twice, south once): see step 7.
+  2. RING 4. Knossos N, Chysauster E, Kizil S. Key: the BULL-LEAPER coin at the far end of Knossos' labyrinth
+     (three reed-mat pits; Daedalus' wings and Ariadne's thread are here). Door: west end of the south side.
+     Order: cup, knight, bull-leaper.
+  3. RING 3. Numantia N, Pergamon E, Khorsabad S, Nineveh W. Key: the HORSEMAN coin in Numantia's streets.
+     Door: south end of the east side. Order: snake, lion, horseman, lamassu.
+  4. RING 2. Babylon N, Persepolis W, Cerveteri S. Key: the LION-AND-BULL coin in the Apadana. Door: east end of
+     the south side. Order: lion-and-bull, spouses, sirrush. Nanni is in Babylon (the copper errand's other end).
+  5. RING 1. Parthenon N, Bassae E, Mausoleum W. Key: the OWL coin inside the Parthenon's peristyle. Door: south
+     end of the east side. Order: centaur, owl, amazon. Apollo's bow is at Bassae.
+  6. OLYMPIA, the core. Four metope medallions (bull, boar, bird, lion, in that order) open the cella door;
+     Zeus' thunderbolt floats between that door and the last lock. The footstool is at the god's feet.
+  7. THE QUARTERS, outside the rings (each asks a DEED; a footstep is not enough). Okeanos rings the world.
+       HADES, west: free Theseus, or stand in Cerberus' hall.
+       THE MARCH, east: cross camp, river and mountains to the cairn above the sea ("thalatta!").
+       OLYMPUS, north: climb to the plateau, then stand on any island beyond it (ramps, wings or Pegasus).
+       THE GAMES GROUND, south: the race in armour, out and back before the water.
+       THE GOTHS, northwest: sixteen beats. The sixteenth shuts the storm. South of the camp, two cousins.
+  8. The footstool. If anything is missing the god says so and the strip shows what.
+OPTIONAL, shown faint or gold on the journey, never required: THE GALLERY (a small gold figure in each work),
+THE COPPER COMPLAINT (Ea-nasir and Nanni, about 15,200 points), THE PLAN (the white stone in the doorless
+room of the EAST COURSE: the dark door at the east road opens once any friendly person has lent you the glass).
+All three as well as the win = the CROWNED journey.
+
+EVERY KEY. W A S D walk · mouse looks (click once to capture) · arrows turn · Shift runs · R a breath burst ·
+Space, left button or Ctrl throws / fires (hold the sling to whirl it) · B or right button raises the shield ·
+E uses, opens, talks, turns a bronze disc, mounts and dismounts · 1 to 8 the old weapons (sword, sling, belly-bow,
+thunderbolt, fire-tube, the six-piece thunderbolt, Apollo's arrows, diskos), then 9 the club, 0 the straps, minus
+Hermes' staff, equals the javelin, and the wheel cycles them · Q the Gorgon's
+head · F a fire-pot · C a kick · X Daedalus' wings · L the lamp · M the wax tablet · V the look (pop-up / voxel /
+relief) · T the briefing deck, from the title and from a run. On the pause menu T is the title (a pediment
+beside the key, the same scheme as Riders: Escape pauses, T returns to the title and keeps the journey, J keeps
+it). The deck that T used to open from the pause menu is X there (the first page) and Z (the last page), so that
+book is not lost. On the title, Z and X walk a row of circles just above the music bar: the filled
+circle is the splash you are on, the others are open, the first keeps a ring because it is the title, and a
+click on a circle goes there. The same row is drawn on the deck when it was opened from a run, and the title is
+the ringed circle at its front: X, Z, the arrows, or a click on that circle keeps the journey and returns to the
+title. The smaller dots higher on a briefing page are which lesson, and they stay · Esc or P pauses · J the journey (title: the shelf; pause: keep this run; fallen:
+rise) · on the shelf: up / down, E takes up, X then E breaks · Shift+M the next music track. A second hoplite joins on the number pad (8 2 4 6 walk, 7 and 9 turn, 0 fires a
+sling) or on a gamepad. The glass splits, left and right. A gold ring on the right is that hoplite's strength.
+Beasts hunt whichever body is nearer. Food and sling-stones can be taken by either. Keys, weapons, rides,
+wings, rites and the journey stay with the first. In the stadium lane, with both hoplites standing in it, the race waits and the sling duel
+begins: five pale stones each, filled as the stones land, first to five. Leaving the lane clears them.
+The first time a legionary, an Immortal, a Persian on the march, or an Amazon looses, you hear a 0 A.D.
+bark (attack, or to war). A comrade's first blow is "I'm coming". Once on the stadium lane, "yes". Once
+indoors at Persepolis, a Kushite envoy: "my lord". The Greek woman's bark is modern pronunciation. The
+filename is what the words are. Consiste, drauga, and the Attic lines stay.
+Talk to Phidias, the Chaldean, the herald, the Nineveh scribe, the Athenian, the Carian, Xenophon, Ea-nasir,
+the Elamite scribe, the Etruscan, or the priest at Pergamon, and the narrator adds one aside. Once each.
+The citation is in the voice ledger. Nothing new is written on the glass.
+A stele stands in Olympia. Stand by it and a singer gives three lines of Seikilos, and the lyre plays the epitaph.
+The base of that stone is at the Mausoleum. Carry it, and the singer adds the last line and the dedication.
+In the Parthenon the Athenians are rehearsing a paean and will not play it until you hold a stone of the hymn.
+Four stones, in the Parthenon, at Bassae, at Pergamon, and in Olympia. Each one gives back a stretch.
+The fourth brings the same hymn on the water organ. Limenios at Bassae, and Mesomedes on the summit,
+are the openings Jan printed in 1899, read twice off that staff, vocal line only.
+Four pale slips bring Limenios back at Bassae. Four warm discs bring the Hymn to the Sun back on the
+summit. Mesomedes is later than this year, and the voice says the gate let him through. At Knossos four
+clay discs bring in a short guess for Nikkal. The voice says it is a guess. The tablet's own notes are
+not played.
+In the Goths' quarter a drone plays, low and slow, rising only a minor third and falling back.
+The narrator says no notes of theirs survive. A Goth then chants two of Wulfila's words for a song,
+and that the king stands. Same voice as the rest of them. The tune was written for this game.
+A low swell sounds once as you enter. South of the camp, two cousins. The Visigoth stands by a pair of
+eagle brooches (Walters, public domain) and says the song is not his. The narrator adds that the old
+Spanish office later called the Gothic song was Latin, and older than the Goths in Toledo. It is not played.
+The Vandal stands by a painted ship from Boscoreale (CC0) and says the sea, not the gate. His own language
+was hardly written, so he uses the Goths' words, in the same voice. A pin-click, then two oar-slaps.
+
+DYING AND KEEPING. Three laurels. A death with laurels left: back at the last lock door or ring crossing. The
+last laurel: if the run was kept (pause J, three pictures name it), J on the fallen screen rises at the last
+keep with three laurels; if not, the run is over and its score goes to the table. A kept run also keeps itself
+silently at doors, rings, new works, deeds, copper stages and the win.
+
+WHAT SCORES. A beast 100 and up (a boss 5000) · a work cleared 2000 and a medal · a push-wall secret 250 · an
+east-course door 150 · an easy rite 400, a hard one 1200 · a field of teeth 300 · a captive 500 · Thanatos 2000 ·
+the cairn 5000 · a gallery figure 150 and 4000 for all · the copper errand about 15,200 · coins, wreaths and
+tripods 100 / 500 / 1000. Eris' apple doubles kills for 22 s; the Delphi wager raises them for 40 s.
+
+THE GLASS, TOP TO BOTTOM. Top left: medals, then the arcade strip (hero, Gorgon heads, pots, bronze keys, the six
+pieces, coins, then amulet, wings, horse, apple, beads, wager, jar, gallery cones, comrades). Top right: the
+kill feed, the round map (green people, red beasts, pale doors, gold keys, more with each sight), the blessing.
+Centre: the crosshair (gold corners = a body in line; an arc = the sling whirling). Above the bar: the journey's
+stamp, the lamp's flame. The bar: the six strata, the abacus (score), laurels (lives), the face, the amphora
+(health), the weapon and its pips, the five ring-key coins.
+
+WHAT IS STILL A STAND-IN. The realms' walls are plain stone and the four heroes are pictograms (their pictures
+are fetched and not yet looked at). Every voice is a synthesiser until Douglas records it. 29 voxel bodies are
+disclosed reconstructions (listed under v1.05).
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.64 — EVERY VOICE ITS OWN, THE NUDGE, A FULLER FIRST LESSON, THE TEMPLE JOKES (still nothing written on the glass)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE MUSIC BAR SPEAKS (v1.69). The bar shows no words. When a track starts, and when the pointer enters the note, the voice says, in the album's accent: the song, the album, the catalogue digits, the release digits, the date in that culture's era, then Douglas P. Stoothoff. Ancient pieces say title, maker, and a year only when one is explicit, and they do not claim Douglas wrote them. Two joke pockets sit off the rings, a small dome and a stand of birch. Walk into one and that language asks you to clear the two foes. A friend there answers in the same language. They are not deeds.
+
+THE MUSIC BAR'S TEXT FITS (v1.66, superseded). Hover over the music bar: the track title and album line now take all the width
+between the note and the controls, wrap to a second line inside the bar if they must, and shrink a little only as a
+last resort. Nothing scrolls and nothing is cut off. v1.69 hides those words and speaks them instead.
+
+WHAT THE DOOR WANTS (v1.65). Press E at a ring's shut door, or at a picture out of its order, and for six seconds a
+dark strip high in the middle of the glass shows that door's pictures in its order: the read ones ringed gold, the
+next one ringed and pulsing, the rest faint; after a short dash, the ring's coin, bright when you hold it and faint
+when you do not. The gold arrow on the round map points at the missing piece, and once a minute the narrator names it.
+
+THE NUDGE. Play three minutes (two and a half the first time) without anything new stamped (no coin, no picture
+read, no work stood in, no deed) and you hear a chime and ONE short line naming the next step, while a big gold
+arrowhead sits on the round map's rim (a bright gold star when the place is already on the map). The step is
+always the next one in the journey's order: this ring's gold coin; then the picture the ring's door wants next
+(press E at it); then a work not yet stood in; then a realm's deed; then, with everything done, the god's
+footstool. It lasts twenty seconds and comes again after three more quiet minutes. Nothing is written.
+
+THE FIRST LESSON now also says how a door reads ("Find those pictures, press E at each in the door's order"),
+that friendly people point the way (walk up, press E), and what the round map's marks are (green friends, the
+throbbing gold star of a deed owed, the gold arrow).
+
+THE CAST. Every speaker has a voice of their own: the priestess and the Chaldean in a temple's echo; the herald and
+the Olympic judge loud and hard; Charon old and trembling; Charun, Thanatos and the lamassu deep, ringing and
+demonic; the shades and the Keres a whispering ghost-chorus; the satyr and Hermes small and quick; the Hydra hissing;
+the boar and the mastiff croaking; the Assyrians, Persians and Romans gruff. A beast's cry is now one of a family,
+picked each time: hoplites shout eleleu, Aristophanes' "ballé ballé, paie!" or a recorded Greek "attack!";
+Assyrian archers "izziz!" or "dīk! dīk!" (kill!); Immortals "drauga!", Darius' "jadiy!" (smite!) or a recorded
+Persian "ready!"; legionaries "consiste!", "feri! feri!" or a recorded Latin "march!"; Amazons a recorded Greek
+woman's "attack!" or "go out against them!". At Asclepius' springs a woman's recorded voice says "heal". The
+recorded voices are 0 A.D.'s (CC BY-SA 3.0, Wildfire Games); the filename is the meaning.
+
+THE TEMPLE JOKES. Talk to the herald, the Athenian, the priest at Pergamon, the Olympic judge, the guide, the Carian
+or the Arcadian shepherd again (after their first piece) and they tell an ANCIENT joke about the festival as a crowd,
+a larder and a show, in their own Greek and voice; the narrator then says it once in English. Who says what, and the
+sources, is docs/TEMPLE_JOKES.md (Epictetus' Olympia, Diogenes' big thieves, Aristophanes' priest with his sack, Zeus
+Averter of Flies, the guide who will not stop, Theocritus' crowd, Aelian's slave threatened with Olympia).
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.60 — THE ROWS ARE NAMED, AND THE WOMEN SPEAK AS WOMEN (still nothing written on the glass)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE LINE-COUNT PAGE (the last page of the splash deck, X/Z, or T then the arrows). Each abacus row is first
+named aloud, then its beads are counted. The NAME SWITCH under the tongue track chooses the tongue of the names
+(see the status-bar section: lyre = English names; the tongue's own picture = names in that tongue). What the
+names are, tongue by tongue, is tools/gen_linecount_voice.py NAMES (and live/assets/audio/voice/lc/note.json).
+Where a name means something it is translated; where it does not, it is said the way that tongue says the
+letters. The jokes a classicist will catch, so the developer is not puzzled by them:
+- JavaScript: Java is Ptolemy's Iabadiou, "barley island" (Geography 7.2.29), so the names say "barley-writing";
+  Old Persian yava is the very word.
+- Python is Pythôn, Delphi's own serpent (Greek, Latin); elsewhere "serpent" (Gothic waurms, Akkadian bashmu,
+  Avestan azhi, Sumerian mush).
+- Rust: Latin robigo (the Robigalia kept it off the wheat), Gothic nidwa (Matthew 6:19), Akkadian shuhtu
+  (verdigris on copper: ask Ea-nasir).
+- Odin: Tacitus says the Germans worship Mercury most (Germania 9). So Hermes, Mercurius, Nabu, Tir, Turms, Lug.
+- Electron: Greek elektron IS amber; Gothic says glesum, the amber word Tacitus heard (Germania 45).
+- Malbolge: Dante's evil ditches; a bolgia is a Latin bulga, a Gaulish bag (Gothic balgs, a wineskin).
+- C is Greek gamma; D is delta, the Gothic letter dags ("day"), Akkadian daltum ("door"); Etruscan wrote no D.
+- WAT is said as it reads: "what?" (ti esti, quid est, hwa ist ...). Zig is the skolion, the zigzag drinking song.
+- C++: "C, more, more", of the loom (the web) for emscripten, of what is not (Parmenides) for Unreal.
+- The grand total: summa summarum (Plautus), Akkadian napharu and Sumerian shu-nigin, the words under real
+  ancient accounts.
+Every name is a best guess on a placeholder voice. The page never shows any of them.
+
+THE WOMEN'S VOICES. The Minoan priestess, Circe, and the Amazon's war-cry are now in women's voices. Play as
+Penthesilea, Medea or Atalanta and her own cries (hunger, "Behold, the Gorgon!", "Drive!", "Pankration!",
+"Thief!", the sour wine) come in a woman's voice; Heracles keeps his. The words are the same Greek.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.38 — THE JOURNEY: WHAT THE GOD REQUIRES, AND HOW A RUN IS KEPT (still nothing written on the glass)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE FULL WIN. Zeus receives you at the golden footstool only when the JOURNEY IS WHOLE:
+  - all six locks read true: the five ring doors and the cella door (the door does not have to be walked
+    through; its pictures have to have been pressed in order);
+  - every one of the eighteen works of the six rings STOOD IN. Standing is feet on its floor. Flying over
+    is not standing.
+  - each realm STOOD IN (past its gate) AND ITS DEED DONE. A footstep is not enough there:
+      HADES: free Theseus from his chair (the far north-east chamber), OR stand in the hall of the hound
+        (the big hall in the far corner; turning Cerberus to stone from a distance counts too).
+      THE MARCH: reach the cairn above the sea (the same moment the army shouts "thalatta!").
+      OLYMPUS: stand on any island beyond the plateau (a ramp is not an island).
+      THE GUTTHIUDA (northwest, a round shield on the map): a later people came through a storm. One Goth
+        guards the house. The band wants Olympia's gold. Sixteen beats, four acts: the scout (stand, speak,
+        an owl coin, he names the four labours), the horses (three tethers, then the herder), the gold
+        (four pieces), the gate (the priest, the guard, the king, then shut the storm). The last beat is
+        the deed. Every Goth has the same voice. The posts are coloured stones: pale for the scout, brown
+        for the tethers, yellow for the gold, green for the herder, white for the priest, grey for the
+        guard, black for the king, blue for the gate. Press E at the one the moment asks.
+    The narrator says a realm's deed the first time you stand in it, and "The deed is done. The god has
+    marked it." when it is.
+That is twenty-seven things. Nothing counts them in digits. The old win (the cella door alone) is gone.
+The gallery, the copper errand and the plan are NOT required. They are shown, faint or gold, as what else
+there is to do; with all three done as well the journey is CROWNED (a gold frame, three laurels on the win).
+The footstool must be in sight: it used to answer through the cella's back wall, from the peristyle.
+
+HOW THE PLAYER IS TOLD (four places, all pictures or voice):
+  1. At the start of every new run the narrator says it once, last of the opening lesson: "Stand in every
+     work. Read every door. Do the deed each realm asks. Then the god will receive you. Pause, and J keeps
+     the journey."
+  2. THE STAMP. A strip of wax above the status bar, for a few seconds, whenever a work is first stood in,
+     a ring's rebus is read, or the god refuses you. It is the whole journey in one row: the works from the
+     deep past inward (a small door after each ring), then the three realms, then the three errands. Gold
+     behind a picture = done. The new one has a white ring pulsing round it.
+  3. THE MAP OF THE GOAL, on the pause screen: a wax tablet with the six strata as nested squares. Each
+     work's sigil sits on its own side of its own ring, gold once stood in, faint until then. A small door
+     stands on each ring's inner edge, on the side its lock is really on: dark with a pale knob = unread,
+     gold = read, and that ring's inner square turns gold with it. The three realms sit outside the wall
+     where they lie: Hades (the hound) and the march (the shield) to the east, Olympus (the winged horse)
+     to the south. A realm you have stood in whose deed is still owed wears a broken gold ring; with the
+     deed done it gets its gold ground like the rest. The bottom right corner holds the three errands: a cone with a ring that fills (the
+     gallery), an oxhide ingot (the copper complaint), an eye (the plan). The centre glows when the journey
+     is whole, and wears a laurel once the god has received it.
+  4. At the footstool, short of whole: "The god will not receive you. The journey is not whole." and the
+     stamp shows what is missing. With the cella door itself unread the old line still plays. The moment
+     the last piece falls into place, anywhere in the world: a fanfare, the stamp, and "The journey is
+     whole. The god waits on his throne."
+
+J IS THE JOURNEY. T is the deck from the title and from a run, and the title from the pause menu. Three acts that are never mixed:
+  TITLE J opens THE SHELF: three wax tablets in a column and a sandal under them (the way back). A gold ring
+    is the cursor (up / down). A blank tablet is blank, and E on it does nothing: a journey is named from the
+    pause, once there is a run to keep. A kept tablet shows, left to right:
+      - its hero, small. Once the god has received that journey the hero HOLDS A SWORD OVERHEAD inside a
+        laurel (the way an old cartridge marked a quest already won on its file screen). A crowned
+        journey adds three gold dots over the hero and a gold frame round the tablet.
+      - its three sigils (its name).
+      - HOW FAR IT HAS GOT: six small nested squares, gold from the outer wall in to the deepest stratum
+        the run has stood in (that one filled gold), and beside them the sigil of the work the hoplite was
+        standing in when it was kept. This is the "world and level" of an old score table, with no digit.
+      - the whole journey in two rows of pictures: the three outer strata above; the three inner ones, the
+        realms and the errands below.
+    E (or Space) on a kept tablet takes it up.
+    X arms a break (a dark crack and a red ring); E again breaks it; a second X or any other key disarms.
+    Escape goes back. J never starts a run. Space on the title still starts a NEW run bound to nothing.
+  PAUSE J keeps the run you are in. The first time, the nine pictures of the hi-score entry appear: choose
+    three (they are the journey's name), and you are back on the pause with a small tablet and your three
+    sigils beside the J. After that, pause J just writes it again. The same three sigils twice is refused.
+    If three journeys are already kept, pause J opens the shelf instead, and there the only thing to do is
+    break one (X, then E): the freed place is named at once. You cannot take a tablet up from the pause.
+  THE FALL. A death with laurels left is the old checkpoint. When the last laurel goes, a kept journey is
+    still on its tablet as it was when last kept, alive: the fallen column shows a J, the tablet and its
+    three sigils. J rises there, with all three laurels again, and never weaker than a third of an amphora.
+    Space goes to the title and the tablet stays. With nothing kept there is no J, and the narrator says nothing was kept.
+A KEPT RUN IS ALSO KEPT SILENTLY (no voice) when a rebus is read, when a lock door or a ring is crossed
+(the checkpoints), when a work is first stood in, at each stage of the copper errand, at the win, and as the
+page or the window closes. Never from a death, and never every frame. Pause J is the only keep that speaks.
+WHAT A TABLET REMEMBERS: where you stand and everything you carry; the locks read; the doors and cracks
+opened; the loose slabs pushed; everything taken; every beast petrified; every trap sprung; the medals; the
+works stood in; the walked ground on the wax tablet (M); the copper errand's stage; the rites that yielded;
+strongboxes, captives, the cairn, the klepsydras, fallen walls, chains and nets. Comrades you freed walk in
+beside you. Living beasts are back where they began, asleep; a field of teeth is back to full unless it had
+crumbled; a chariot or Pegasus is back at its post. The exe also writes each tablet as a file
+(%APPDATA%\ALTARCATION\saves) so a machine that forgets its browser data does not forget the journey.
+
+THE WIN SCREEN. Nike on the left. On the right the map of the goal, all gold, a laurel on the god, and your
+journey's three sigils under it if it was kept. The errands in the corner stay faint if they were not done.
+One laurel below; three for a crowned journey. SPACE (after a moment) goes on to the three pictures of the
+hi-score.
+
+THE HI-SCORE TABLE. Each run is its three pictures, its abacus, then HOW FAR IT GOT: the same six nested
+squares as on the shelf (gold in to the deepest stratum it stood in) with the sigil of the work it ended
+in beside them. A run that fell in the outermost ring shows one gold square and the hunters' fox; a run
+that reached Olympia shows all six and the eagle. A run the god received wears a small laurel at the end
+of its row. Runs written down before v1.38 have no such mark.
+
+THE DECK. T on the title or in a run opens a book of diagrams. On the pause menu T does not open it: T there
+returns to the title (the journey is kept), because a bare T on that menu was read as "title", the way Riders
+uses it, and not as "open the book". X on the pause menu opens the book at the first page, and Z opens it at
+the last, which is what T used to do from pause. Arrows or Space turn the page. T or Escape closes it back to
+where it was opened. When the book was opened from a run, the splash row under the lesson dots is every lesson
+plus the title (the ringed circle at the front). X, Z, the arrows, or a click on that circle keeps the journey
+and returns to the title. Nothing on those pages is a sentence. The last page is a mouth and three arcs: the
+voice says how many lines the ledger holds, and the glass does not paint that number. A click on an abacus row,
+the row whose height the pointer is on, says the count again from that row. The speaker of the
+deck is not the corridor narrator.
+
+THE RITES, when you come near, and when an easy or a hard one yields, say so. The first of a kind speaks.
+The later ones of that kind stay quiet.
+
+APOLLO'S ARROWS. Four blessings, each a picture under the round map, never a name. They fan. They bend
+toward a beast. One heavy arrow shoves what it strikes (the tomb at Halicarnassus). A ring of light walks
+with you and burns what it touches (Pergamon). The heavy one and the ring are picked up in those works.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.25 — GREEN PEOPLE, SIGHTS, AND THE EAST COURSE
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+The grid stays 256. The realms already fill the rest. The new ground is a shaft east of the outer ring road
+(x 178 is the door, x 179–182 are the halls) beside the march, which begins at x 184. A longer wing does not
+fit. It is on the roadmap as soon, and it needs a larger kernel.
+
+PEOPLE. Every work that has a person has at least one standing in it, friendly, green on the round map at
+the top right. Green is always there, within the map's reach. The wax tablet (M) shows those same green
+dots only after a person has lent you the glass. Talking to any friendly person, including the guide in
+the first hall of the east course, lends the glass. Their own line still plays. The guide faces west and
+says, in Greek, to look at the dark door.
+
+THE ROUND MAP grows. With nothing earned it reaches 18 cells: green people, red beasts, pale ordinary
+doors. The glass reaches 5 cells of memory and shows gold dots for keys and medallions. The scry (a gold
+disc in the second hall) reaches 9, and 28 on the round map: copper dots on the cracks, pale dots on the
+boat-hook rings, honey dots on the twin mouths, white dots on caches. The plan (a white stone in the room
+that has no door) reaches 14, and 40 on the round map, and the tablet draws every cell of a work you have
+already entered. Solving a ring's rebus makes the tablet remember that ring. Walked ground is never forgotten.
+
+THE EAST DOOR (x 178, y 116) does not open until the glass is held. Press E on it then. The halls behind
+it, in order, and what opens the next crack (pressing E on a crack only tells you; it does not open it):
+  Pitch. A black crack. The fire-tube of Delium, which is in the first hall with a jar of pitch, burns it.
+  Diskos. A pale crack. The stones are in the second hall. Throw the diskos; it glances and the crack goes.
+  A pit, four cells, floor sunk. Walking in hurts and puts you back on the last safe cell. A pale ring
+    stands on the far side. With the boat-hook (first hall), face the ring and press E. You cross.
+  Thunderbolt. A gold crack. The bolt is on the far side of the pit. Shoot the crack.
+  A brazier. Shoot the brazier, not the crack. The dark crack beyond it opens. Any shot that passes the
+    brazier counts, including the diskos.
+  Two grey slabs that rise and fall together on one beat. The cells beside them stay wall. Dash while
+    they are up.
+  A loose tan block. Run into it (Shift, or the breath burst).
+  A wreath, then the shaft ends.
+The twin mouths are honey and pale rings on the floor. They sleep until the scry. One is in the first
+hall. The other is in a room of its own (y 200–203) with no door. Step in one and you come out of the
+other with a short shove. The plan is in that room. Nothing else reaches it.
+
+No new words on the glass. The narrator says each of these once. The colours are green, red, pale, gold,
+copper, pale blue, honey and white. None of them is a borrowed mark.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.20 — THE BAR, THE THREE SLIDERS, THE SAME WORLD
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+The gold bar, the three icons under the glass, and the thin line under the music are drawn in TITLE SCREEN
+AND CONTROLS below. Space on a world nothing has been played in does not raise that world a second time.
+After a match, or once you have walked, raising a world shows the same bar again. No new picture comes from
+which language owns a motion. The diskos still bounces once and throws chips.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.15 — VOICE, AND THE CORRIDOR GLASS
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+ONE MOUTH. The narrator never talks over himself. At the start you hear, in this order and not all at once:
+the hero's name (if it was not already finishing from the title), then "the games begin", then walk, throw,
+use, weapons, and how the world is drawn. A place's introduction, a person you speak to, a rebus, a weapon
+you have just taken up, and the copper letter wait their turn behind that lesson. They are not cut off.
+
+THE HARD KNOCKS may share the air with creature cries and with blows, once nobody is explaining anything.
+A low amphora, a death, a gaze, a tired horse, an omen, a fall, the chimera's fire, the frogs: one sentence
+at a time, over the noise of the fight, never over a lesson. While a lesson is speaking or still waiting,
+cries drop to a murmur. The first time you hear "don't shoot the help", "locked", "wrong order", "you need
+a key", "you need a coin", or "Archimedes would be proud", that sentence is a lesson. Every later time it
+is just the corridor, and the beasts stay loud.
+
+TITLE. Space still begins the games. 1–4 or the arrows still choose the hero; pointing at a different hero
+stops the name that was being said. The same hero does not start his name over.
+The first thing on the glass is still the glide down the outer road, one full lap. After that lap the
+view either walks a real stretch of the world, facing where it is going and shooting only what is already
+ahead, or glides another long hall that is not that outer road (an inner road, the stadium, the hippodrome,
+or some other long run). At the end of such a hall the view eases around the corner. When the demonstration
+hoplite falls, the next place is a different one. Space still starts the seed untouched.
+
+PLAY, new pictures (no words):
+  Gold corners on the crosshair: a body sits in the line of the stone (close, and nearly centred).
+  An arc around the crosshair: the sling is being whirled. A tap is an ordinary stone. A full arc hits harder.
+  A round dark shield, top right: red dots are beasts within about eighteen cells, pale specks are doors.
+    The gold dot is you.
+  M: a wax tablet of ground you have actually walked. Brown is wall, pale is a door, the dark dot is you.
+  L: the oil lamp, indoors. A small flame on the left shrinks as the oil burns. Out of doors the day is unchanged.
+    A spring refills the lamp as it refills you.
+  R: a short burst of speed, if you have breath. It spends breath and then the breath returns.
+  B, or the right mouse button: the shield comes up. You walk slower. A blow from in front is a small wound
+    and a clang. The quick marble head at Pergamon cannot freeze you while the shield is up.
+  1–8 choose a weapon you own. 8 is the diskos, a marble that bounces once and throws chips. You do not start with it.
+
+FOUR PICTURE-RITES, each an easy one and a hard one. Same shapes.
+  Sandals, Olympia. Stand on one and look east (yaw 0). The lone sandal is generous: any modest look, and
+    the sling gains stones. Three sandals wear one, two, and three gold pips. Do them in that order, look
+    east, and look a little upward. The third puts the diskos in your hand.
+  A marble head on a short column, Pergamon, with a red wedge of floor. That wedge is its gaze. The slow
+    narrow one only drags your feet. The quick wide one freezes you unless the shield is up. A bronze ring
+    on the floor, off to the side of the gaze, ends it. Easy pays oil. Hard pays light for the bow.
+  Diamonds in the floor at Knossos, and the same diamonds painted on the wall: that painting is the goal
+    (the gold diamond). The easy pair: stepping on a tile turns only that tile. The hard three: stepping
+    turns that tile and the next one along the row. Step the first, then the last.
+  A bronze disc. A gold tick on the rim wants the pale notch. The easy disc already agrees: stand in the
+    pale pool in front of it. The hard pair, at Bassae, are turned with E, one eighth of a circle each press.
+    Both ticks must meet their notches. Easy pays oil. Hard pays light.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v0.80 — THE EIGHTEEN WORKS (supersedes the v0.50 route below, which is kept as history)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE WORLD: six concentric rings = six STRATA of time, 180 x 180 cells (450 m). You start in the OUTERMOST ring (the
+deepest past) on its north road, at Göbekli Tepe, and work INWARD through time to Olympia (404 BCE) at the centre.
+Each ring: a two-cell ROAD runs round its outer edge; each side of the ring is one work, its monument built from
+its measured plan, opening onto the road. A gold LOCK in the ring's inner wall leads one ring in.
+
+  ring 5 (start)  N Göbekli Tepe (T-pillar circles) · E Jericho (the tower) · S Cashtal yn Ard (cairn) · W Ur (ziggurat)
+                  KEY: the TOWER coin, at Jericho beside the tower. LOCK: near the north end of the WEST side (Ur).
+  ring 4          W gatehouse plaza · N Knossos (central court, labyrinth) · E Chysauster (round houses) · S Kizil (caves)
+                  KEY: the BULL-LEAPER coin, at the far end of Knossos' labyrinth. LOCK: west end of the SOUTH side.
+  ring 3          S Khorsabad (lamassu gate) · W Nineveh (galleries) · N Numantia (hill town) · E Pergamon (the stair)
+                  KEY: the HORSEMAN coin, in Numantia's streets. LOCK: south end of the EAST side (by Pergamon).
+  ring 2          E gatehouse · N Babylon (Ishtar Gate, processional way) · W Persepolis (Apadana) · S Cerveteri (tumuli)
+                  KEY: the LION-AND-BULL coin, in the Apadana. LOCK: east end of the SOUTH side.
+  ring 1          S gatehouse · W Mausoleum · N Parthenon · E Bassae
+                  KEY: the OWL coin, inside the Parthenon's peristyle. LOCK: south end of the EAST side (by Bassae).
+  ring 0 (core)   Olympia: the Temple of Zeus + the Altis (Heraion, Philippeion, treasuries, stadium tunnel, the Zanes,
+                  Pelopion, the ash altar, Nike on her pillar). The last lock is in the cella (bull, boar, bird, lion).
+
+EVERY RING LOCK is a REBUS of that ring's works in ROUTE ORDER: one picture per work (its people's SIGIL). One
+MEDALLION stands in each work of the ring, beside its monument. Visit them in the order the door shows, press E.
+With the ring's KEY in hand (its coin lights on the status bar), the lock opens.
+
+THE PEOPLE: each work has friendly people wearing their people's SIGIL on a floating disc over their heads (the
+same picture as the work's medallion and lock tile). That disc is how a player knows WHO they are without a word:
+  fox = Göbekli Tepe hunters (no language survives: they whistle) · tower = Jericho townsfolk (whistle and hum)
+  cairn = Manx islander (Manx Gaelic) · lyre = Sumerian musician · bull-leaper = Minoan priestess (Linear A, unread)
+  cup = Cornish farmer · knight = Tocharian knight and monk · lamassu = Assyrian scribe · lion = Nineveh scribe
+  horseman = Celtiberian, Iberian merchant, Vascon (Aquitanian/Basque) · snake = Pergamene priest
+  sirrush = Chaldean priest · lion-and-bull = Persian courtier, Elamite scribe · spouses = Etruscan of Caere
+  amazon = Carian · owl = Athenian · centaur = Arcadian shepherd · eagle = Phidias and the Olympic judge
+Press E beside them: they speak their own tongue (docs/VOICE_LEDGER.md says what each line means). The NARRATOR
+names each work and its people the first time you step into it.
+
+HOSTILE PEOPLE (ranged): Amazons (Bassae, Mausoleum), Persian Immortals (Persepolis: they shout "drauga!", "the
+Lie!"), Assyrian archers (Nineveh), Roman legionaries besieging Numantia ("consiste!"). Everyone else that attacks
+is a creature of the work's own art; each work has one BOSS (Göbekli's aurochs ... Olympia's Geryon).
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v0.95 — THE ARCADE LAYER AND THE THREE REALMS (docs/INSPIRATIONS.md says which arcade idea each came from)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE HERO (title screen): four picture cards above SPACE. Left/right (or 1-4) chooses; the narrator says the name.
+  Heracles: strongest blows, slowest, eats the most.  Penthesilea: the best armour.  Medea: the strongest Gorgon's head
+  (it reaches farthest).  Atalanta: fastest feet, quickest shots. Her card is lit gold when chosen.
+HUNGER: your strength drains slowly all game (Heracles twice as fast). Barley cake, figs and cheese restore it, past the
+  brim of the amphora (gold drops above it = overfed). A dark jug is SOUR WINE: it costs strength (the hero spits:
+  "oxos!", vinegar). Below a third, the hero says "peinô, peinô" (I'm starving) and the narrator teases.
+FIELDS OF DRAGON'S TEETH: a low mound ringed with white teeth. While you are near, a creature of that place springs from it
+  every few seconds (up to five at a time). Shoot it, kick it, burn it, or show it the Gorgon: it shrinks in three
+  steps and crumbles (+300).
+THE GORGON'S HEAD (Q; the gold face with snake hair on the top-left strip, one per head carried): everything you can see
+  within about 14 cells (Medea: 27) turns to stone at once; bosses lose a third of their life. A Gorgon face fills the
+  screen for a moment.
+THANATOS (Death, winged, in Hades): weapons pass through him (a clang). He drifts toward you and drains strength by
+  touch; when he has taken enough he leaves, and comes back. The Gorgon's head kills him; so does HERACLES, by wrestling:
+  four blows of the sword or kicks from Heracles (only him) and Death is beaten (+2000).
+SHADES (pale figures in Hades): they gibber, rush, strike once and are gone.
+THIEVES: a Harpy or a satyr runs at you; touched, you lose a Gorgon's head, a bronze key, fire-pots or three owl coins
+  ("kleptês!"), and it runs away. Kill it before it gets far and it drops what it took.
+AMULETS (a picture with a gold ring draining round it, 22 s):
+  a gold ring = the ring of Gyges: creatures cannot see you unless they bump into you.
+  a lion's mane = the Nemean lion's skin: nothing hurts you (a clang).
+  a bright round shield = Perseus' mirror shield: arrows and Circe's cup go back to whoever threw them, and Medusa's
+    gaze turns on her.   a green cape with a little Gorgon = Athena's aegis: everything near you runs.
+HERMS (a stone pillar with a head, a blue ring on the ground): step to it and you are at its twin.
+BRONZE KEYS AND STRONGBOXES: the fallen sometimes drop a small bronze key (bosses always). A brass-lidded chest opens with
+  one (E). Inside: fire-pots, a Gorgon's head, food, pitch, an amulet or moly; six chests hold the SIX PIECES of the
+  Cyclopes' thunderbolt (six gold bolt pictures on the strip). All six: weapon 6, three bolts at once, chaining, for 25 s,
+  then the pieces scatter and must be found again.
+FIRE-POTS (F; red pots on the strip): thrown in an arc; where it lands, fire burns for six seconds. Stay out of it.
+THE DELIUM FIRE-TUBE (weapon 5, found in the Ten Thousand's march): a short cone of flame; it burns pitch (pips).
+THE PANKRATION KICK (C): close in front of you; it hurts, knocks the creature back and stuns it. Heracles kicks hardest.
+CHARIOTS (Olympia, Persepolis, Ur, the Great King's camp): E beside one to take the reins. W drives, S brakes, A/D steer;
+  the mouse aims where you shoot, not where the horses go. At speed the scythes cut down what you run over. A horse
+  head with a green bar = the horses' wind: when it is red they crawl; drive to a stone water trough. If the chariot
+  takes too much, it is wrecked and throws you. E again to step down.
+CAPTIVES: a figure tied to a stake (three in the Great King's pen; Theseus in a far chamber of Hades). E frees them; they
+  follow and fight for you (a bronze helmet on the strip each). They cannot be hurt by your weapons.
+OWL COINS AND STALLS: every owl coin is also money (a coin picture and beads on the strip: a gold bar per five). A stall
+  shows its ware on a table and its price as a stack of coins. E to buy ("péprātai!", sold). Grey octahedra on the
+  stalls are upgrades: armour, speed, strength, magic (three of each). Charon keeps three stalls at the Styx.
+CIRCE (a woman who vanishes and reappears): her cup turns you into a PIG for ten seconds: the view drops, goes pink, a snout
+  shows; you cannot fight or use anything, you run a little faster, you oink. MOLY (a white flower on a stem, from
+  Hermes on Olympus or found in Knossos) wards off one cup ("the moly holds").
+DAEDALUS' WINGS (found in Knossos; also sold): X to take off and land. You rise above the walls and fly where you look.
+  The feathers on the strip are the wax: they fade as it melts. Look up too far (near the sun) and it melts fast and
+  the narrator shouts; when it is gone you glide down. Creatures cannot bite you up there; arrows still fly.
+MEDUSA (Olympus, the western island): do not FACE her for long; the edges go grey and then you are hurt and frozen for a
+  moment. With Perseus' shield up, face her: her own gaze petrifies her.
+THE CHIMAERA (Olympus, the eastern island): she sets the ground on fire where you stand.
+
+THE THREE REALMS, behind TIME GATES (doors in the outer ring's wall):
+  HADES (east gate, north half): a maze of dark chambers, roofed. The Styx is a channel across it that burns as you
+  wade; two dry crossings. Charon's stalls stand by the first. Cerberus waits in the big hall in the far corner; Theseus
+  is tied up in the far north-east chamber. Five fields of dragon's teeth breed shades and demons.
+  THE MARCH (east gate, south half): the Great King's camp (tents; the captives' pen; three chariots and troughs), the
+  plain, the Kentrites river (it slows you; three fords), the Kardouchian mountains (three winding passes), the Great
+  King's chariot in the southern plain, and the SEA at the end. Come near the stone cairn above the shore: the army
+  shouts "thálatta, thálatta!" (the sea, the sea) and you get 5000.
+  OLYMPUS (south gate): a long stair climbs to a columned plateau (Hermes, three stalls); beyond it a packed field of
+  islands floats over a chasm, and six further discs sit in the gaps the pack left. Some are joined by ramps; the rest
+  need the wings. Walk off an edge and you are hauled back to the last firm ground, hurt. Medusa, the Chimaera, Perseus'
+  shield, a thunderbolt piece and a Gorgon's head wait on the packed islands, not on the six that were added.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.10 — THE COPPER COMPLAINT (Ea-nasir of Ur; still nothing written on the glass)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+THE TWO MERCHANTS (an oxhide-ingot disc over each head): EA-NASIR (Ur, ring 5, by the start) and NANNI
+  (Babylon, ring 2). They are shades: the real men traded about 1750 BCE, thirteen centuries before the
+  game's 404 BCE, and they have not settled their account since. The whole of Nanni's letter - the oldest
+  customer complaint in the world, UET 5, 81 - is in docs/EA_NASIR.md, transliteration and translation.
+  In game it is never written: the narrator reads it to you in pieces as you work, and both men greet you
+  in Akkadian with lines from the tablet itself (Ea-nasir: "Fine quality copper, I will give!" Nanni:
+  "What do you take me for?"). Whichever merchant the errand needs next, the other one POINTS at him.
+THE ERRAND (you are the messenger, the one who finally does it properly):
+  0. Talk to Ea-nasir twice (E). First the pitch (250 points), then test his copper: it is bad (250).
+  1. Fetch the SEALED TABLET (a tilted clay slab near the start of the world - the temple of Shamash).
+     Walk onto it (500).
+  2. Take the tablet to Nanni in Babylon. He dictates the complaint's first half (500).
+  3. The MONEY-BAG Ea-nasir withheld sits by a lair in enemy territory (a golden sphere). Take it (1000).
+  4. Carry it to Nanni. While you carry silver EVERY beast can smell it and comes for you (Eris' apple
+     wears off; silver does not). Delivery: 1000.
+  5. Back in Ur, Ea-nasir's forecourt holds EIGHT INGOTS: five fine (bright copper), three not (dull).
+     Choose them ONE BY ONE with E, as the letter demands. Fine: 180 each, a coin chime, "This one rings
+     true." Not fine: rejected, as is your right, no penalty but the walk.
+  6. Carry the five fine ingots to Nanni (the beasts again). HUGE POINTS: 10,800, eighteen owl coins and a
+     Gorgon's-head charge. The whole errand pays about 15,200 - the largest score in the game, ten points
+     for every mina of the eighteen talents.
+THE SPINNING HEAD (on a stone pedestal beside Ea-nasir): yes, that meme. No portrait of Ea-nasir survives;
+  the face the internet spins is an anonymous worshipper from Tell Asmar a thousand years older, and the
+  spinning videos in circulation are modern renders of unverified rights, so the game uses none of them.
+  DPS Cortex minted this one (spin-gif) from Ur's own figure, on a drawn pedestal; it turns forever, and
+  finishing the complaint GILDS it and sets the pedestal turning too. A second spin, from the Met's CC0
+  photograph of the actual worshipper statue, rides in the archive only (docs/EA_NASIR.md has the receipts).
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.05 — THE 3D VISUAL CORTEX (ask 34, item s, built; nothing new is written on the glass)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+HOW TO READ A BLOCKY BEAST (press V to the middle look, VOXEL): since v1.05 those figures are true 3D bodies,
+  not flat cards. DPS Cortex 2.00 measured every cut-out (tools/cortex_rig3d.py; the pack is
+  live/assets/tex/rig3d.json): where its spine runs, which end is the head, where its legs are. The body you
+  see is boxes parented joint to joint on that graph (live/src/body3d.js), coloured by sampling the cut-out
+  itself. A 3D beast FACES WHERE IT GOES: its spine yaws along its heading (toward you when it stands and
+  watches), and the gallop pitches about its pelvis with the legs swinging along the spine. If a galloping
+  animal crosses your view sideways, that is the measured spine, not a card trick. In POP-UP and RELIEF the
+  creatures stay paper and stone cards facing their reader, as reliefs do; the same measurements set their
+  facing and their stride length.
+WHICH BODIES ARE MEASURED, WHICH ARE RECONSTRUCTIONS (the k2 rule, said out loud): Cortex classifies every
+  picture before rigging it. A SILHOUETTE or RELIEF CHIP gets its own measured body. A DIG PHOTO (a full-bleed
+  photograph of the object in its case or trench) or an OVAL CHIP (a medallion whose raster is not the whole
+  animal) is NOT the animal: in the VOXEL look it receives a disclosed RECONSTRUCTION body - one documented
+  animal plan (DPS Cortex primitives, from Meaty Tesseract's proportions), composited whole and signed with
+  its check + inference levels in rig3d.json - until an honest figure is cut from the work. The twenty-nine:
+  bassae_amazon, bassae_arcadian, cerveteri_cerberus, gobekli_vulture, khorsabad_great_lamassu,
+  khorsabad_horse, khorsabad_lamassu, kizil_tocharian_knight, kizil_tocharian_monk, knossos_minotaur,
+  mausoleum_amazon, mausoleum_carian, nin_archer, nin_lamassu, nin_mastiff, nin_scribe,
+  numantia_verraco_boar, oly_boar, oly_hind, oly_mare, parthenon_athenian, parthenon_frieze_horse,
+  per_eagle, per_griffin, per_hound, per_priest, persepolis_bull, persepolis_elamite_scribe, persepolis_lion.
+  Six relief fragments with no measurable legs keep the old extruded slab instead (a boar's head is a head):
+  gobekli_boar, knossos_bull, mausoleum_quadriga_horse, nin_lioness, nin_onager, parthenon_centaur.
+WHY A MIXED MONSTER LOOKS RIGHT: composite creatures follow the rules in DPS Cortex dps_cortex/composite.py
+  (the R rules of creature design - one host spine, joins only at neck/girdles/pelvis, a wing in its own
+  shoulder socket, mass over the feet; the P rules of scientific reconstruction - skeleton first, every part
+  labelled measured/inferred/speculative, never bone-tight). The Babylonian sirrush already obeys them, which
+  is why nobody has faulted it in three thousand years. `python cortex.py composite --example sirrush` shows
+  the working. The eight CC0 animal models in assets_src/models_cc0/ were measured for proportions only
+  (docs/MODELS.md); nothing harvested reaches the glass as itself.
+NO NEW CUE: the title now simply works when clicked the instant it appears (v1.00's itch build died on that
+  click; the art accessors exist from parse and the title ignores input until it is ready). Same pictures,
+  same sounds, same voices as v1.00 otherwise.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v1.00 — THE DEFERRED CUES (still pictures, sounds and voice; nothing new is written on the glass)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+ERIS' APPLE (a gold apple; Olympia and the Olympus plateau): for 22 seconds every hostile creature comes for you
+  and will not flee, and kills score double. A gold apple with a draining ring sits on the upper strip. The narrator
+  names it when you take it, and again when the spell fades.
+THE KLEPSYDRA (a clay jar of blue water; Hades, near the gate, and the Parthenon): step into its circle and the jar
+  starts. Eight owl coins spill out. The water sinks for 14 seconds (the C++ trap module does the fraction). When it
+  is empty the leftover coins vanish, and if you are still inside you are hurt. On the title, up or down fills a jar
+  at the left: that is the contest. The run begins at the Hades jar, and when that water is gone the run ends.
+  During play the same jar on the strip shows the water that is left.
+NETS OF THE FATES (a rope ring on the floor; Hades and Knossos): step in it once and you are held for a little over
+  a second. The ring disappears.
+HEPHAESTUS' CHAINS (unseen until you touch them; Hades, Babylon, Khorsabad): they shove you back and hold you for a
+  moment, and then you can see them. Kick (C) three times and they break.
+FALLING WALLS (Babylon, Khorsabad, and two on the march): a slab hangs in the air. Come near, but not under it, and
+  it drops. Where it lands is a wall. Stand under it when it lands and you are hurt. Fly or ride over it and you are not.
+ARIADNE'S THREAD (a spool; Knossos, and a chamber in Hades): gold beads on the floor, up to thirty-six, leading to
+  that realm's gate, or back to the start if you are in the six rings. They refresh as you walk. A short row of beads
+  on the strip means you are carrying it.
+ASCLEPIUS' SPRING (a pale basin, green water, a staff with a snake; Olympia and the Olympus plateau): stand in it
+  and you heal, past the brim of the amphora, up to the same limit as a feast. You do not heal while you are in the air.
+THE DELPHI TRIPOD (three bronze legs and a bowl, on the Olympus plateau): E stakes three owl coins. A flame lights.
+  Creatures already alive, and whatever a field of teeth sprouts while the flame burns, have more life, and kills
+  score more (half again, then double, then two and a half, and it will not go past the third stake). Forty seconds.
+  The flame and a draining ring are on the strip. No coin, and you only hear the buzz.
+THE GALLERY (one small gold figure on a plinth in every work, including the three realms): touch it and it is yours
+  (+150). A gold cone appears on the strip for each one. All of them: a fanfare and +4000.
+APOLLO'S ARROWS (a gold bow; Bassae and the Olympus plateau): the long gold arrow on the status bar, the seventh
+  weapon. No number key: the wheel reaches it. It fires arrows of light and spends the pale pips. Two blessings, gold
+  and blue octahedra: the arrows fan three ways on one pull, or they bend toward the nearest creature in front of you.
+PEGASUS (a sea-horse card with two pale wings; an island of Olympus, and once more on the plateau): E beside it to
+  mount, E to get down. Look up to climb, level to cruise, look down to come to earth. A horse with wings on the strip
+  is its wind; when that fades it will not stay up. It does not use the wax of Daedalus' wings. High over the Styx you
+  are not burned. Low, you are.
+
+STILL SOON: two players at once, and a versus battle. The klepsydra contest is the timed run. The realms' walls are
+  still the fallback stone until the figure crawl's pictures have been looked at. Hero cards stay the four pictograms
+  until a looked-at cut exists. k2, the chip creatures with no honest figure, stay chips.
+
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+v0.85 — NEW CUES (traps of each work's own making, omens, the kill feed, medals, real animals)
+═════════════════════════════════════════════════════════════════════════════════════════════════════════════
+TRAPS NOW BELONG TO THEIR WORK (every trap still works BOTH ways: it springs on whoever steps on it, you or a beast,
+and the player can spring it on purpose by shooting it). The old two (hanging capital, oil amphora) stay in the
+Greek and Anatolian works; three new ones:
+- ROLLING DRUM (Göbekli Tepe, Jericho, Cashtal yn Ard): a big stone drum lying on its side on a pale square
+  PRESSURE STONE. Its axle points ACROSS the longest open run from that stone: the drum rolls down that run
+  (stone-grind as it starts, a crash and a spray of chips where it stops). Cue: a drum lying in a corridor is
+  always aimed down the corridor. Step on the stone and get out of its line, or SHOOT the drum while creatures
+  are in its line. Damage: 35 to you, 85 to each creature it rolls over (each one is hit once).
+  Narrator if a beast sets it off: "Incoming column!"; if you did: "Archimedes would be proud."
+- FALLING BRICKS (Babylon, Persepolis, Khorsabad): a stack of twelve glazed bricks, Ishtar-Gate BLUE with every
+  fourth one GOLD, hanging over a pressure stone. Step on the stone (or shoot the stack) and they fall: on landing
+  30 to you within a cell, 70 to each creature within a cell and a half.
+- REED-MAT PIT (Knossos, three in the labyrinth, plus one oil jar): a square of PALE STRAW-COLOURED MATTING over
+  the floor. THE PALER SQUARE IS THE ONLY CUE. Step on it and it gives way: a black hole. A creature that walks into
+  an open pit is gone (one-hit); YOU take 25 and are hauled back to the last firm floor you stood on. The narrator:
+  "Mind the matting." Lure the labyrinth's creatures across a mat you have already found.
+
+OMENS (every 80-140 seconds once you have played 75 s; the gods are moody). One of three, at random:
+- THUNDER (6 s): the whole view flashes white, a thunderclap; every hostile creature within 25 cells FLEES for 6
+  seconds. The chorus cries "Zeùs brontâi!" (Zeus thunders!). Use it to get past a crowd.
+- ECLIPSE (12 s): the sun and the sky light sink to a dusk; any creature still lying FLAT (dormant) within 20 cells
+  WAKES and folds up. Hushed narrator. Get your back to a wall.
+- TRUCE (10 s): an OLIVE BRANCH appears on the glass inside a ring that empties as the truce runs out; the herald
+  cries "ekekheiría!" (Thucydides 5.49: the Olympic truce). No creature attacks while the branch is up, but they
+  still walk. Use it to reach a key or a medallion.
+
+KILL FEED (top right): the cut-out of each creature you just petrified appears in a small dark frame and fades over
+four seconds, newest at the bottom, five at most. No names: the picture is the name.
+
+MEDALS (top left): clear EVERY hostile creature of one work and its people's SIGIL appears on a GOLD DISC in the top
+left corner, with a fanfare, +2000 and the narrator: "A whole work cleared. Have a medal." Eighteen discs = the whole
+world cleared.
+
+THE STATUS BAR NOW (v0.80+, supersedes "three nested squares" and "the two coins" below):
+- Six nested squares (far left) = the six strata of time; the lit one is where you are; gold-edged = already opened.
+- Five ring-key coins, outermost ring first, each with that ring's own picture (tower, bull-leaper, horseman,
+  lion-and-bull, owl); dim until carried.
+
+REAL ANIMALS UNDER THE ANCIENT CRIES: the dog, horse, cattle, pig and onager (donkey) cries now carry a real
+recording of that animal underneath, quieter (CC0 / CC BY, provenance in live/assets/audio/calls/calls.json). The
+ancient-language word is still the voice. No lion: the only "lion roar" on offer was a monster sound effect.
+
+EVERY CREATURE WALKS (the paper-doll rig, live/src/rig.js): four-legged beasts walk, then trot, then gallop as they
+speed up (the gallop rocks the body); two-legged ones stride and swing their arms; birds beat their wings; snakes and
+dolphins ride a wave; the scorpion skitters on six legs. A creature turns to look the way it is going. Its body breathes
+when it stands, flinches when hit, lunges when it bites; an archer draws its bow. Where the picture is a fragment or a
+medallion (most of them today) it walks on hinged PAPER legs cut from its own picture, like a split-pin paper doll.
+
+FRIENDLY PEOPLE GESTURE (a cue): when you first come near, they BECKON (arm up, waving). Then they POINT: the arm swings
+out toward the NEXT MEDALLION of their ring's lock (or toward the lock itself once it reads true). Follow the arm.
+When you press E they talk with their hands and nod in time with their line.
+
+v0.90 — THE CREATURES ARE THE WORKS' OWN FIGURES (full body): the striding lion of the Lion Hunt (Nineveh), the Ishtar
+Gate's lion, aurochs and sirrush (Babylon: blue-glaze bricks round their edges), the Louvre lamassu (Khorsabad), the
+Persepolis lion-and-bull, the Mausoleum lion, the Parthenon centaur, the onager and ram of the Standard of Ur, the
+Etruscan horseman (Cerveteri), the Knossos bull-leaper, the bronze griffin of Olympia (the Stymphalian bird), the
+Göbekli Tepe boar and bird-man pillar, the verraco of Numantia (a granite boar on paper legs). People too: the Knossos
+snake goddess (the priestess), the Etruscan spouses, Tocharian knight and monk, the Sumerian musician, Persian and
+Elamite courtiers, the Assyrian scribe, an Athenian of the frieze, a Carian of the Amazon frieze, an Arcadian.
+Nine medallion SIGILS are now cut from the works too (sirrush, lion-and-bull, bull-leaper, lyre, spouses, lamassu,
+knight, amazon, horseman): the picture on a medallion is the people's own art. Where a creature walks on its OWN legs
+(the lions, aurochs, sirrush, onager, horse), those legs are cut from the picture.
+REAL ANIMALS, v0.90: a real lion under the Akkadian "išgum!" (Lincoln Park Zoo), Athena's little owl under the birds'
+"kikkabaû" (Aristophanes' owl call), a short-toed eagle under "klág klág", marsh frogs under "brekekekèx koàx koáx".
+
+THE COLUMNS ARE RAISED FROM THE CAD PLATE: every column's centre is read from live/assets/cad/altarcation_plan.dxf
+at boot (not a cue for the player; the self-check prints "columns raised from DXF m/n").
+
+THE TITLE MUSIC is "Yes-No Column, Come To Life!" (Douglas's choice; it has a vocal, allowed over the rule).
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+THE ROUTE (v0.50, history: one long level, outside in; each ring crossing is a checkpoint)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+1. NINEVEH (outer ring). You start at the east end of the south gallery. The walls are the Lion Hunt reliefs.
+   Get the GASTRAPHETES (belly-bow: a long wooden stock lying a few steps west of the start).
+   Get the LION KEY: a gold ring, in the open-sky courtyard on the north side (the "lion garden", Room S).
+   The NORTH GATE (gold-tinted slab, middle of the north side) is a REBUS LOCK: see "Rebus locks" below.
+2. PERGAMON (middle ring). An open walkway runs round the podium; the Gigantomachy frieze faces you.
+   The THUNDERBOLT KEY (a pale gold ring) lies on the SOUTH walkway, under the frieze.
+   The WEST STAIR climbs onto the podium. At its top: the second rebus lock (eagle, snake, thunderbolt).
+3. OLYMPIA (core). The Altis, on top of the podium; the Temple of Zeus on its three steps.
+   THE THUNDERBOLT OF ZEUS (weapon 4) floats inside the cella, before the last door.
+   The LAST DOOR (inside the cella) is a four-picture rebus with no key: bull, boar, bird, lion.
+   Behind it: the statue of Zeus. Stand at the golden footstool and press E. That is the win.
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+REBUS LOCKS (the puzzles that replace every "find the X" text)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+- A lock is a gold-tinted door slab. Its face shows a ROW OF ROUND PICTURES, left to right, cut from the art
+  (e.g. lion head, chariot wheel, arrow). Below the row, faint, the KEY it also wants (lion / thunderbolt coin);
+  the key picture lights up once you carry that key.
+- Somewhere in the SAME RING stand MEDALLIONS: waist-high stone pedestals with one round picture on top.
+- Walk to the medallions in the ORDER the door shows and press E at each. Right one: a bronze chime, and that
+  picture on the door gets a gold halo. Wrong one: a low buzz, every halo goes out, start again (the medallion
+  disc flips round to show it heard you). Linear on purpose: never hard, sometimes long.
+- Voice backup: walking into a locked door plays the narrator's "Read the pictures on the door, left to right."
+  Pressing E at the throne too early: "The god will not receive you until the last door reads true."
+- Solving a lock also sets your checkpoint at that door.
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+WILE E. COYOTE TRAPS (both ways)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+- HANGING CAPITAL: a Doric capital hangs on a rope over a pale square PRESSURE STONE in the floor.
+  · Step on the stone (you OR a creature) and it drops. Its SHADOW on the floor darkens as it falls: that
+    darkening disc is the warning. Get off the stone.
+  · SHOOT THE ROPE (aim just above the stone, at the capital) to drop it on whatever is standing there.
+    The narrator: "Archimedes would be proud."  Damage: 40 to you, 90 to a creature.
+- OLIVE-OIL AMPHORA: a tall red-brown jar. Shoot it (or let it be hit) and it bursts into a glossy golden
+  slick that lasts ~25 s. Creatures that run onto it slip (they spin, slow down, and take a knock).
+  YOU slide on it too: your steering goes loose until you are off it.
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+WHAT THE PICTURES ON THE STATUS BAR MEAN (no digits anywhere)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+- Three nested squares (far left): the three rings; the lit one is where you are (outer Nineveh, middle
+  Pergamon, inner Olympia).
+- The counting board: a Salamis abacus. Each rod is a power of ten, right rod = units, and the rods run on
+  through tens, hundreds, thousands, ten-thousands, hundred-thousands, and millions. A bead ABOVE the bar is
+  worth 5, each bead BELOW is worth 1. It is your score.
+- The last page of the briefing is one abacus per row of the roadmap's line-count table. A track along the
+  bottom, with a picture for the tongue, slides either way: English, then the ancient tongues. Comma and
+  period do the same, and so does the wheel. The voice reads that row's beads from the ones rod through the
+  millions rod, and the rod it is saying lights gold. A zero on a higher rod is still said, so the empty
+  millions rod lights too. The words are kept in step with the table: when the roadmap's line counts change,
+  the same digit and place words speak the new number. Nothing on that page is written.
+  v1.60: before each row's beads the voice NAMES that row's language (JavaScript, C, Zig ... the grand total).
+  Under the track sits a gold switch: sound arcs on its left, the lyre at its left end, the chosen tongue's
+  picture at its right end, and key-cap N. The gold knob sits on the one that names the rows: the lyre means
+  the names are said in English over the ancient digits; the tongue's picture means the names are said in that
+  tongue too. N or a click flips it, and the count starts again from the top. While a name is being said the
+  row's frame is bright, sound arcs stand beside it, and the knob glows. When the count itself is English the
+  switch is dim (both ends are the lyre).
+- Green laurel wreaths: lives.
+- The face (a head cut from the art): helmeted warrior from the Pergamon frieze = healthy; the worried seer from
+  Olympia's east pediment = hurt; the agonised giant from the Pergamon frieze = nearly dead. Cracks spread
+  across it as health falls; it greys when you die.
+- The amphora: health. Gold liquid level = health; it turns red below a quarter.
+- Weapon icon + pips: the weapon in hand and its ammunition (light pips 1-15, gold 16-30, orange 31-60).
+  Small row underneath: the weapons you own (dim = not yet found).
+- The two coins at the right: the LION key and the THUNDERBOLT key (dim until carried).
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+CREATURES, PEOPLE, SECRETS
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+- Creatures lie FLAT ON THE FLOOR like a closed pop-up page until they see you; then they fold up (paper flap
+  sound) and come. Shoot one that is still flat and it wakes. When killed they turn grey and fold flat:
+  "petrified", back into the art.
+- Each creature cries in the language of its work (Akkadian verbs at Nineveh, Aristophanes' animal noises in
+  the Greek rings). The Voice Ledger (docs/VOICE_LEDGER.md) says which is which and why.
+- FRIENDLY PEOPLE never attack. Each work that has a person has one in the level, and the east course has
+  a guide as well. They are green dots on the round map. Stand close and press E: they speak a hint in
+  their own language, and the first one lends the glass (see v1.25). Shooting one makes the narrator snap
+  "Don't shoot the help!" and the judge call you a cheat in Elean ("adikeir!").
+- PUSH-WALLS (secrets): a few wall slabs slide when you press E facing them (stone-grind sound, the hoplite
+  cries "heureka!"). Behind: treasure. v0.50 has two: off the outer north gallery, and on the west side of the
+  Pergamon band.
+- The frogs croaking "brekekekex koax koax" now and then on the Altis are Aristophanes' Frogs (405 BCE).
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+TITLE SCREEN AND CONTROLS (pictures + key caps only; the narrator says each control once, in the first 40 s)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+SPACE + sandal = start.  W A S D + sandal = walk.  Eye = mouse look (click the view once to capture the mouse).
+E + hand = use / open / talk.  V + three swatches = cycle the look: POP-UP (paper) / VOXEL (blocks) / RELIEF
+(photoreal).  1 2 3 4 + weapon icons = xiphos (sword), sling, gastraphetes (belly-bow), keraunos (thunderbolt).
+ESC + pause bars = pause.  Shift = run.  Mouse wheel = next weapon.  Shift+M = next music track.
+A gold bar across the glass fills while the stones, the languages and the world are raised. It comes back
+when a new world is raised after a match. It carries no numerals.
+Below the glass, three icons sit with the music controls. The notes set the music. The wave sets blows and
+cries. The mask sets the narrator. A thin gold line under that bar means a track is still arriving.
+The copyright line rides a plucked lyre string (the Lyre-String Pluck): every pluck is a real wave on a string.
+
+HI-SCORE ENTRY: three PICTURES instead of initials. Left/right choose, SPACE picks, BACKSPACE takes back.

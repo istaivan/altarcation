@@ -1,0 +1,20 @@
+{
+ "source": "D:\\dps phaser projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\assets_src\\calls\\donkey\\donkey.mp3",
+ "calls": [
+  {
+   "file": "donkey_01.wav",
+   "dur_s": 0.734,
+   "f0_hz": 292.7
+  },
+  {
+   "file": "donkey_02.wav",
+   "dur_s": 0.39,
+   "f0_hz": 1021.3
+  },
+  {
+   "file": "donkey_03.wav",
+   "dur_s": 0.328,
+   "f0_hz": 1000.0
+  }
+ ]
+}

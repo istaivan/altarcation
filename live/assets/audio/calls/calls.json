@@ -1,0 +1,56 @@
+{
+ "dog": {
+  "source": "https://freesound.org/people/felix.blume/sounds/199261",
+  "license": "CC0 1.0",
+  "artist": "felix.blume",
+  "calls": 1
+ },
+ "horse": {
+  "source": "https://freesound.org/people/GoodListener/sounds/322450",
+  "license": "CC BY 3.0",
+  "artist": "GoodListener",
+  "calls": 1
+ },
+ "cattle": {
+  "source": "https://freesound.org/people/JarredGibb/sounds/233134",
+  "license": "CC0 1.0",
+  "artist": "JarredGibb",
+  "calls": 1
+ },
+ "pig": {
+  "source": "https://commons.wikimedia.org/w/index.php?curid=31891822",
+  "license": "CC BY 3.0",
+  "artist": "erdie",
+  "calls": 1
+ },
+ "donkey": {
+  "source": "https://freesound.org/people/felix.blume/sounds/152907",
+  "license": "CC0 1.0",
+  "artist": "felix.blume",
+  "calls": 3
+ },
+ "lion": {
+  "source": "https://freesound.org/people/Terwelp/sounds/24797",
+  "license": "CC BY 3.0",
+  "artist": "Terwelp",
+  "calls": 3
+ },
+ "eagle": {
+  "source": "https://freesound.org/people/falconbeard/sounds/73559",
+  "license": "CC BY 3.0",
+  "artist": "falconbeard",
+  "calls": 3
+ },
+ "owl": {
+  "source": "https://freesound.org/people/klankbeeld/sounds/583580",
+  "license": "CC BY 4.0",
+  "artist": "klankbeeld",
+  "calls": 2
+ },
+ "frog": {
+  "source": "https://freesound.org/people/Astounded/sounds/519272",
+  "license": "CC BY 4.0",
+  "artist": "Astounded",
+  "calls": 3
+ }
+}

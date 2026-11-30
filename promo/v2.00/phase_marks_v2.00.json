@@ -1,0 +1,19 @@
+{
+  "version": "2.00",
+  "titleAtSec": 258.5,
+  "phaseMarks": {
+    "gobekli_choros": 0,
+    "knossos_traps": 26,
+    "nineveh_combat": 52,
+    "babylon_rebus": 78,
+    "pergamon_looks": 104,
+    "parthenon_oracle": 130,
+    "olympia_zeus": 156,
+    "hades_realm": 182,
+    "olympus_agon": 206,
+    "chronicle_wheel": 230,
+    "title_screen": 254,
+    "title": 256,
+    "deck_briefing": 278
+  }
+}

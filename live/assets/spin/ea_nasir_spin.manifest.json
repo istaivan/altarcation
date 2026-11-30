@@ -1,0 +1,21 @@
+{
+ "kind": "spin_gif",
+ "tool": "DPS Cortex dps_cortex/spingif.py",
+ "source_sprite": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\sprites\\ur_sumerian_musician.png",
+ "source_note": "live/assets/tex/sprites/ur_sumerian_musician.png (the game's own Ur figure stands in for Ea-nasir; no portrait of him survives)",
+ "licence": "Public domain ancient artwork via ALTARCATION's PD pipeline (docs/PD_SOURCES.md); sprite ur_sumerian_musician, Royal Cemetery of Ur material, already shipped in-game",
+ "method": "pseudo-3D squash turntable (width ~ cos, mirrored darkened back); pedestal drawn in code; NOT a true 3D render",
+ "crop": [
+  0.0,
+  0.0,
+  0.6,
+  0.42
+ ],
+ "frames": 24,
+ "size": 256,
+ "duration_ms": 80,
+ "loop": 0,
+ "gif": "ea_nasir_spin.gif",
+ "poster_png_twin": "ea_nasir_spin.poster.png",
+ "bytes": 277629
+}

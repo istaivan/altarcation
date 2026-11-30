@@ -1,0 +1,14 @@
+﻿[
+    "pkg-as/abacus.wasm",
+    "pkg-clang/altar_kernel.wasm",
+    "pkg-cpp/traps.wasm",
+    "pkg-csharp/dotnet.js",
+    "pkg-d/popup.wasm",
+    "pkg-go/planner.wasm",
+    "pkg-grain/behave.wasm",
+    "pkg-malbolge/vm.wasm",
+    "pkg-odin/chips.wasm",
+    "pkg-rust/columns.wasm",
+    "pkg-wat/lyre.wasm",
+    "pkg-zig/seed.wasm"
+]

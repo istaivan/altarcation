@@ -1,0 +1,44 @@
+{
+  "schema": "dps-playthrough-history/v1",
+  "game": "ALTARCATION: Return to Temple Gyro-Nam",
+  "takes": [
+    {
+      "recordedAt": "2026-11-27T00:17:31.046Z",
+      "version": "2.00",
+      "takeN": 2,
+      "durationSec": 300,
+      "mb16": 38.11,
+      "mb43": 35.87,
+      "storeArtCount": 95,
+      "packStatus": "PACK PASS",
+      "takeSeed": "#7EED28CC",
+      "runSeed": "#E0DA517D",
+      "tracks": [
+        "titlebgm.mp3",
+        "hiscore.mp3",
+        "10 distinct Douglas P. Stoothoff bgmXX.mp3 masters (-16 LUFS)"
+      ],
+      "branches": [
+        "gobekli_choros",
+        "knossos_traps",
+        "nineveh_combat",
+        "babylon_rebus",
+        "pergamon_looks",
+        "parthenon_oracle",
+        "olympia_zeus",
+        "hades_realm",
+        "olympus_agon",
+        "chronicle_wheel",
+        "title_screen",
+        "title",
+        "deck_briefing"
+      ],
+      "mp4_16x9": "Altarcation_Gameplay v2.00 take 2 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "Altarcation_Gameplay v2.00 take 2 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\promo\\v2.00\\contact_sheet_v2.00_take2.jpg",
+      "musicHud": "#music-hud 12/12 synced (12/59 distinct Douglas MP3s; strict No-Text icon bar)",
+      "visualInspection": "PASS (visually inspected contact_sheet_v2.00_take2.jpg + Title + OlympiaZeus + ChronicleWheel: all 12 works/realms live, 0 freezes, CHOROS acoustic chevrons, 14 lit Chronicle seals, 3D STL monuments, zero prose text, #music-hud 12/12)",
+      "notes": "v2.00 Rally 1 Modernization (keep-forever Take 2 after visual gate caught P.ammo NaN freeze in Take 1): CHOROS 6-Pillar Vocal Flow (Go WASM choros_arbitrate + C wall-occlusion + sidechain ducking + zero-text Voice Medallion [H]), Eightfold Chronicle Wheel [K] (64 seals), 32 cultural 3D models + 8 polyasset STL meshes + 5 .doa earcons, 32 passive & hostile 3D traps (C++ WASM), 12/12 polyitch WASM LIVE, UE 5.8 C++ L3 DLL, all 3 Look modes [V], 4 ZIPs + Win64 EXE + Catty Y8/Itch/GJ (80 imgs) + Steam (15 exact-dim imgs)."
+    }
+  ]
+}

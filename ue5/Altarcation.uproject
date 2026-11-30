@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "ALTARCATION native kernel: the same c/altar_kernel.c the page compiles to wasm (rays, slides, damage).",
+	"Modules": [
+		{
+			"Name": "Altarcation",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

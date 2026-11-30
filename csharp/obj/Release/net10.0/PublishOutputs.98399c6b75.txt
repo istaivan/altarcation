@@ -1,0 +1,3 @@
+D:\dps phaser projects\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\tools\_stage\csharp-pub\altarcation.runtimeconfig.json
+D:\dps phaser projects\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\tools\_stage\csharp-pub\dotnet.js
+D:\dps phaser projects\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\tools\_stage\csharp-pub\web.config

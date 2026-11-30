@@ -1,0 +1,17 @@
+# Extra-language Wasm modules ride inside the itch zip. The live/ JS client stays the game. Additive only.
+graft = true
+canvas_id = "#view"
+title = "ALTARCATION"
+wasm_opt = false
+
+# Every module is OPTIONAL: delete live/polyitch/ and the page plays identically on live/src/twins.js.
+# Build: tools/build_wasm.ps1. Gates: live/src/polyglot.js (boot) and tools/parity.mjs (scale).
+
+[clang]
+kernel_glob = "c/*.c"
+
+[wat]
+entry = "kernels/lyre.wat"
+
+[zig]
+entry = "zig/seed.zig"

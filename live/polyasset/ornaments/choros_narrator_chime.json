@@ -1,0 +1,24 @@
+{
+  "event": "sting",
+  "archetype": "sting",
+  "blurb": "bright upward quote \u2014 achievement / mastery",
+  "source_track": "bgm01.mp3",
+  "quoted_at": 174.58,
+  "quoted_notes": [
+    "A3",
+    "A#3",
+    "G3",
+    "C4"
+  ],
+  "quoted_hz": [
+    215.3,
+    236.9,
+    193.8,
+    258.4
+  ],
+  "salience": 0.598,
+  "seconds": 0.85,
+  "seed": 11,
+  "derived": true,
+  "excerpt": false
+}

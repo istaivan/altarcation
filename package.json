@@ -1,0 +1,57 @@
+{
+  "name": "altarcation",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ALTARCATION: Return to Temple Gyro-Nam. A Wolfenstein-genre shooter through eighteen great works of art. The playable version is live/version.js.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "parity": "node tools/parity.mjs",
+    "probe": "node tools/probe.mjs",
+    "wasm": "powershell -ExecutionPolicy Bypass -File tools/build_wasm.ps1",
+    "lines": "python tools/linecount.py",
+    "zip": "python tools/package_zips.py",
+    "dist": "electron-builder --win portable dir",
+    "depot": "python tools/package_steam_depot.py"
+  },
+  "build": {
+    "appId": "com.stoothoff.altarcation",
+    "productName": "ALTARCATION",
+    "copyright": "Copyright \u00a9 2026 Douglas P. Stoothoff",
+    "files": [
+      "desktop/**",
+      "live/**",
+      "!live/**/*.mp3",
+      "!live/**/*.wav",
+      "!live/**/*.flac",
+      "!live/assets/music/**/*.ogg",
+      "!live/assets/audio/**/*.ogg",
+      "!live/assets/sfx/*.ogg"
+    ],
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "dir"
+      ],
+      "icon": "desktop/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "altarcation-v${version}-win64.exe"
+    },
+    "asarUnpack": [
+      "**/*.opus",
+      "**/*.wasm"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}

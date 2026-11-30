@@ -1,0 +1,11 @@
+﻿{
+    "version":  "1.64",
+    "target":  "AltarcationEditor Win64 Development",
+    "flags":  "-NoUBA -MaxParallelActions=6",
+    "seconds":  337.1,
+    "dll":  "ue5/Binaries/Win64/UnrealEditor-Altarcation.dll",
+    "bytes":  53248,
+    "sha256":  "5f2e700ea5f964fb5b1fbec252dea17801047cda396c90f0ee4171576b8b1702",
+    "built":  "2026-11-05 22:01:18Z",
+    "kernel":  "c/altar_kernel.c included unchanged by ue5/Source/Altarcation/Private/AkKernel.cpp"
+}

@@ -1,0 +1,124 @@
+  // ── v0.95 THE REALMS. Each lies behind a TIME GATE (a door in the outer ring's wall: Time Soldiers' gates between
+  //    eras). Hades is a maze of chambers (the dungeon crawl), the march an open country ending at the sea, Olympus a
+  //    climb and then islands in the sky over a chasm (fall and you are hauled back; Daedalus' wings cross it). ──
+  const water = new Uint8Array(N * N);   // 1 the Styx, 2 a river, 3 the sea, 4 the chasm under Olympus
+  const realmSpots = [];
+  const R = (id) => WORKS.findIndex((w) => w.id === id);
+  const claim = (id, rr) => { const { x0, y0, x1, y1 } = REALMS[id], wi = R(id); for (let y = y0 - 1; y <= y1 + 1; y++) for (let x = x0 - 1; x <= x1 + 1; x++) if (inb(x, y)) { work[at(x, y)] = wi; ring[at(x, y)] = rr; } return wi; };
+  const cell = (x, y, wi, h = 0, open = 1) => { if (!inb(x, y)) return; setFloor(x, y, h, open); work[at(x, y)] = wi; };
+  const gateTo = (wi, rr, x0, y0, x1, y1) => {   // a straight corridor through the outer wall, its middle cell a door
+    const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0));
+    for (let i = 0; i <= n; i++) { const x = x0 + Math.sign(x1 - x0) * i, y = y0 + Math.sign(y1 - y0) * i; cell(x, y, wi, 0, 1); ring[at(x, y)] = rr; if (i === (n >> 1)) kind[at(x, y)] = K.DOOR; }
+  };
+  const rspot = (x, y, what, id) => realmSpots.push({ x: x + 0.5, y: y + 0.5, what, wi: R(id) });
+  const rzone = (id, x0, y0, x1, y1) => zones.push({ wi: R(id), cells: [[x0, y0], [x1, y1]] });
+  // HADES: a maze of chambers 5 x 5 (the dungeon crawl), roofed and dark; the Styx flows across it; Cerberus at the end
+  {
+    const H = REALMS.hades, wi = claim('hades', 6), RS = 6, nc = Math.floor((H.x1 - H.x0) / RS), nr = Math.floor((H.y1 - H.y0) / RS);
+    const room = (i, j) => [H.x0 + 1 + i * RS, H.y0 + 1 + j * RS];
+    for (let j = 0; j < nr; j++) for (let i = 0; i < nc; i++) { const [x, y] = room(i, j); for (let v = 0; v < 5; v++) for (let u = 0; u < 5; u++) cell(x + u, y + v, wi, 0, 0); }
+    const seen = new Uint8Array(nc * nr);
+    const open = (i, j, di, dj, door) => {   // the shared wall between two chambers: a 3-cell opening, or one door
+      const [x, y] = room(i, j);
+      for (let k = 1; k <= 3; k++) {
+        const cx = di ? x + (di > 0 ? 5 : -1) : x + k, cy = dj ? y + (dj > 0 ? 5 : -1) : y + k;
+        if (door && k !== 2) continue;
+        cell(cx, cy, wi, 0, 0); if (door) kind[at(cx, cy)] = K.DOOR;
+      }
+    };
+    const gj = Math.min(nr - 1, Math.floor((40 - H.y0 - 1) / RS)), stack = [[0, gj]]; seen[gj * nc] = 1;
+    while (stack.length) {   // depth-first maze over the chambers, from the gate's chamber
+      const [i, j] = stack[stack.length - 1];
+      const nb = [[1, 0], [-1, 0], [0, 1], [0, -1]].filter(([di, dj]) => i + di >= 0 && j + dj >= 0 && i + di < nc && j + dj < nr && !seen[(j + dj) * nc + i + di]);
+      if (!nb.length) { stack.pop(); continue; }
+      const [di, dj] = nb[rng.int(nb.length)];
+      open(i, j, di, dj, rng.float() < 0.18); seen[(j + dj) * nc + i + di] = 1; stack.push([i + di, j + dj]);
+    }
+    for (let t = 0; t < nc * nr * 0.14; t++) { const i = rng.int(nc - 1), j = rng.int(nr - 1); if (rng.float() < 0.5) open(i, j, 1, 0, false); else open(i, j, 0, 1, false); }   // loops
+    const [gx, gy] = room(0, gj); gateTo(wi, 6, C + RINGS[5].d1 - 1, gy + 2, gx, gy + 2);
+    // the Styx: a channel across the maze, two crossings; Charon keeps the western bank of the first
+    const sx = room(Math.floor(nc * 0.62), 0)[0] + 2, by0 = room(0, 3)[1] + 2, by1 = room(0, nr - 3)[1] + 2;
+    for (let y = H.y0 + 1; y < H.y1; y++) for (let x = sx - 1; x <= sx + 1; x++) { cell(x, y, wi, STYX_H, 0); water[at(x, y)] = 1; }
+    for (const by of [by0, by1]) for (let x = sx - 1; x <= sx + 1; x++) { cell(x, by, wi, 0, 0); water[at(x, by)] = 0; }
+    for (let k = 0; k < 3; k++) rspot(sx - 3, by0 - 1 + k, 'stall', 'hades');
+    rspot(sx - 4, by0 + 2, 'npc_charon', 'hades');
+    // Cerberus' hall: four chambers made one, far side
+    { const [x, y] = room(nc - 2, nr - 2); for (let v = 0; v < 11; v++) for (let u = 0; u < 11; u++) cell(x + u, y + v, wi, 0, 0); rspot(x + 5, y + 5, 'boss', 'hades'); }
+    { const [x, y] = room(nc - 1, 0); rspot(x + 2, y + 2, 'captive_theseus', 'hades'); }
+    for (const [i, j] of [[2, 1], [3, nr - 2], [6, 4], [8, nr - 5], [nc - 3, 2]]) { const [x, y] = room(i, j); rspot(x + 2, y + 2, 'lair', 'hades'); }
+    for (const [i, j] of [[1, nr - 1], [nc - 1, nr >> 1]]) { const [x, y] = room(i, j); rspot(x + 2, y + 2, 'herm', 'hades'); }
+    { const [x, y] = room(5, nr >> 1); rspot(x + 2, y + 2, 'thanatos', 'hades'); }
+    for (const [i, j] of [[4, 0], [nc - 4, nr - 1]]) { const [x, y] = room(i, j); rspot(x + 2, y + 2, 'strongbox_piece', 'hades'); }
+    for (let j = 0; j < nr; j++) for (let i = 0; i < nc; i++) { const [x, y] = room(i, j); rzone('hades', x, y, x + 4, y + 4); }
+  }
+  // THE MARCH (Xenophon's Anabasis): the Persian camp, the plain, the Kentrites, the Kardouchian mountains, the sea
+  {
+    const A = REALMS.anabasis, wi = claim('anabasis', 7);
+    for (let y = A.y0 + 1; y < A.y1; y++) for (let x = A.x0 + 1; x < A.x1; x++) cell(x, y, wi, 0.35 * Math.sin(x * 0.21) * Math.sin(y * 0.17), 1);
+    for (let t = 0; t < 140; t++) { const x = A.x0 + 3 + rng.int(A.x1 - A.x0 - 6), y = A.y0 + 30 + rng.int(A.y1 - A.y0 - 50); if (rng.float() < 0.7) kind[at(x, y)] = K.WALL; }   // boulders
+    // the camp of the Great King: tents (walled, one door each) and a pen of captives
+    for (let k = 0; k < 6; k++) {
+      const tx = A.x0 + 6 + (k % 3) * 20, ty = A.y0 + 6 + Math.floor(k / 3) * 10;
+      for (let y = ty; y <= ty + 4; y++) for (let x = tx; x <= tx + 6; x++) if (y === ty || y === ty + 4 || x === tx || x === tx + 6) kind[at(x, y)] = K.WALL; else sky[at(x, y)] = 0;
+      kind[at(tx + 3, ty + 4)] = K.DOOR; rzone('anabasis', tx + 1, ty + 1, tx + 5, ty + 3);
+    }
+    { const px = A.x0 + 50, py = A.y0 + 22;
+      for (let y = py; y <= py + 5; y++) for (let x = px; x <= px + 8; x++) if (y === py || y === py + 5 || x === px || x === px + 8) kind[at(x, y)] = K.WALL;
+      kind[at(px + 4, py)] = K.DOOR; for (let k = 0; k < 3; k++) rspot(px + 2 + k * 2, py + 3, 'captive', 'anabasis'); }
+    for (let k = 0; k < 3; k++) { rspot(A.x0 + 12 + k * 18, A.y0 + 28, 'chariot', 'anabasis'); rspot(A.x0 + 14 + k * 18, A.y0 + 31, 'trough', 'anabasis'); }
+    // the Kentrites: a river across the plain, three fords
+    const ry = A.y0 + 48;
+    for (let y = ry; y <= ry + 2; y++) for (let x = A.x0 + 1; x < A.x1; x++) { cell(x, y, wi, -1.2, 1); water[at(x, y)] = 2; }
+    for (const fx of [A.x0 + 10, A.x0 + 34, A.x0 + 58]) for (let y = ry; y <= ry + 2; y++) for (let x = fx; x <= fx + 2; x++) { cell(x, y, wi, -0.3, 1); water[at(x, y)] = 0; }
+    // the Kardouchian mountains: rock with three winding passes, climbing
+    const my0 = A.y0 + 70, my1 = A.y0 + 96;
+    for (let y = my0; y <= my1; y++) for (let x = A.x0 + 1; x < A.x1; x++) kind[at(x, y)] = K.WALL;
+    for (const p0 of [A.x0 + 8, A.x0 + 33, A.x0 + 58]) {
+      let x = p0;
+      for (let y = my0; y <= my1; y++) { x = Math.max(A.x0 + 3, Math.min(A.x1 - 5, x + (rng.int(3) - 1))); const h = 3.2 * Math.sin(Math.PI * (y - my0) / (my1 - my0)); for (let u = 0; u < 3; u++) cell(x + u, y, wi, h, 1); }
+    }
+    // the sea at Trapezus: the march ends at the shore ("Thalatta! Thalatta!", Anabasis 4.7.24)
+    for (let y = A.y1 - 12; y < A.y1; y++) for (let x = A.x0 + 1; x < A.x1; x++) { cell(x, y, wi, SEA_H, 1); water[at(x, y)] = 3; if (y > A.y1 - 9) kind[at(x, y)] = K.WALL; }
+    rspot(A.x0 + 34, A.y1 - 16, 'cairn', 'anabasis');   // Mount Theches: the cairn they piled when they saw the sea
+    gateTo(wi, 7, C + RINGS[5].d1 - 1, A.y0 + 4, A.x0 + 1, A.y0 + 4);
+    rspot(A.x0 + 3, A.y0 + 2, 'npc_xenophon', 'anabasis');
+    for (const [x, y] of [[A.x0 + 20, A.y0 + 40], [A.x0 + 56, A.y0 + 104], [A.x0 + 30, A.y0 + 120]]) rspot(x, y, 'strongbox_piece', 'anabasis');
+    for (let k = 0; k < 3; k++) rspot(A.x0 + 6 + k * 3, A.y0 + 40, 'stall', 'anabasis');
+    rspot(A.x0 + 34, A.y0 + 125, 'boss', 'anabasis'); rspot(A.x0 + 60, A.y0 + 36, 'lair', 'anabasis'); rspot(A.x0 + 12, A.y0 + 110, 'lair', 'anabasis');
+    rspot(A.x0 + 40, A.y0 + 42, 'delium_tube', 'anabasis');
+    rzone('anabasis', A.x0 + 3, A.y0 + 30, A.x1 - 3, A.y0 + 46); rzone('anabasis', A.x0 + 3, A.y0 + 52, A.x1 - 3, A.y0 + 68); rzone('anabasis', A.x0 + 3, A.y0 + 98, A.x1 - 3, A.y1 - 16);
+  }
+  // OLYMPUS: a stair climbing out of the south gate, the gate plateau (Hermes, the stalls), then islands in the sky
+  {
+    const O = REALMS.olympus, wi = claim('olympus', 8);
+    for (let y = O.y0; y <= O.y1; y++) for (let x = O.x0; x <= O.x1; x++) { cell(x, y, wi, CHASM_H, 1); water[at(x, y)] = 4; }
+    gateTo(wi, 8, C, C + RINGS[5].d1 - 1, C, O.y0 - 1);
+    for (let y = O.y0; y <= O.y0 + 15; y++) for (let x = C - 3; x <= C + 3; x++) { cell(x, y, wi, (y - O.y0 + 1) * 1.0, 1); water[at(x, y)] = 0; }   // the climb
+    const PH = 16, py0 = O.y0 + 16;
+    for (let y = py0; y <= py0 + 8; y++) for (let x = C - 20; x <= C + 20; x++) { cell(x, y, wi, PH, 1); water[at(x, y)] = 0; }
+    for (let i = 0; i < 9; i++) for (const yy of [py0, py0 + 8]) columns.push({ x: (C - 19 + i * 4.75) * CELL, z: (yy + 0.5) * CELL, y: PH, h: 6, r: 0.4, style: 'ionic', work: wi });
+    rspot(C - 2, py0 + 4, 'npc_hermes', 'olympus'); for (let k = 0; k < 3; k++) rspot(C + 6 + k * 3, py0 + 4, 'stall', 'olympus');
+    rzone('olympus', C - 18, py0 + 1, C + 18, py0 + 7);
+    // islands: discs at varying heights; some joined to the plateau or each other by ramps, the rest only by flight
+    const isl = [];
+    for (let t = 0; t < 300 && isl.length < 16; t++) {
+      const cx = O.x0 + 8 + rng.int(O.x1 - O.x0 - 16), cy = py0 + 14 + rng.int(O.y1 - py0 - 20), r = 3 + rng.int(4);
+      if (isl.some((q) => Math.hypot(q.cx - cx, q.cy - cy) < q.r + r + 5)) continue;
+      isl.push({ cx, cy, r, h: 13 + rng.int(12) });
+    }
+    isl.sort((a, b) => Math.abs(a.cx - C) - Math.abs(b.cx - C));
+    for (const q of isl) for (let y = q.cy - q.r; y <= q.cy + q.r; y++) for (let x = q.cx - q.r; x <= q.cx + q.r; x++) if ((x - q.cx) ** 2 + (y - q.cy) ** 2 <= q.r * q.r) { cell(x, y, wi, q.h, 1); water[at(x, y)] = 0; }
+    const ramp = (ax, ay, ah, bx, by, bh) => {
+      const n = Math.max(1, Math.abs(bx - ax), Math.abs(by - ay));
+      for (let i = 0; i <= n; i++) { const x = Math.round(ax + (bx - ax) * i / n), y = Math.round(ay + (by - ay) * i / n), h = ah + (bh - ah) * i / n; for (const [dx, dy] of [[0, 0], [1, 0], [0, 1]]) if (inb(x + dx, y + dy) && water[at(x + dx, y + dy)] === 4) { cell(x + dx, y + dy, wi, h, 1); water[at(x + dx, y + dy)] = 0; } }
+    };
+    let prev = { cx: C, cy: py0 + 8, h: PH };
+    isl.forEach((q, k) => { if (k % 5 === 4) return; ramp(prev.cx, prev.cy, prev.h, q.cx, q.cy, q.h); if (k % 2 === 0) prev = q; q.walk = true; });
+    const far = isl.slice().sort((a, b) => a.cx - b.cx);
+    rspot(far[0].cx, far[0].cy, 'boss_medusa', 'olympus'); rspot(far[far.length - 1].cx, far[far.length - 1].cy, 'boss', 'olympus');
+    const fly = isl.filter((q) => !q.walk);
+    for (const [k, what] of ['mirror_shield', 'strongbox_piece', 'gorgoneion', 'wreath'].entries()) { const q = fly[k % Math.max(1, fly.length)] || isl[k]; rspot(q.cx + (k > 1 ? 1 : 0), q.cy, what, 'olympus'); }
+    rspot(isl[1].cx, isl[1].cy, 'herm', 'olympus'); rspot(isl[isl.length - 2].cx, isl[isl.length - 2].cy, 'herm', 'olympus');
+    rspot(isl[2].cx + 1, isl[2].cy, 'lair', 'olympus'); rspot(isl[5].cx + 1, isl[5].cy, 'lair', 'olympus');
+    for (const q of isl) rzone('olympus', q.cx - q.r + 1, q.cy - q.r + 1, q.cx + q.r - 1, q.cy + q.r - 1);
+  }

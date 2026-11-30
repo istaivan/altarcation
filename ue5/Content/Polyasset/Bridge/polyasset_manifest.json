@@ -1,0 +1,375 @@
+{
+  "format": "polyasset-bridge",
+  "version": 1,
+  "written": "2026-11-26T22:43:20.946811+00:00",
+  "philosophy": "web primary \u00b7 UE5 parallel \u00b7 Electron later (same live/)",
+  "project": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03",
+  "web": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live",
+  "ue5": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5",
+  "electron": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\desktop",
+  "staging": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset",
+  "note": "CONTENT tables stay with export_bridge.mjs / Bridge CSVs. This file is ART/AUDIO only. Stable IDs (pa_*). Electron must point at the same live/ itch already hosts.",
+  "entries": [
+    {
+      "id": "pa_still_ea_nasir_spin",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\spin\\ea_nasir_spin.gif",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_ea_nasir_spin.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ea_nasir_spin.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "id": "pa_still_ea_nasir_spin_poster",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\spin\\ea_nasir_spin.poster.png",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_ea_nasir_spin_poster.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ea_nasir_spin_poster.png",
+      "w": 256,
+      "h": 256
+    },
+    {
+      "id": "pa_still_r2_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\r2_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_r2_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_r2_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_r1_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\r1_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_r1_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_r1_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_r0_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\r0_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_r0_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_r0_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_cerveteri_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\cerveteri_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_cerveteri_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_cerveteri_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_babylon_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\babylon_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_babylon_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_babylon_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_chysauster_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\chysauster_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_chysauster_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_chysauster_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_kizil_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\kizil_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_kizil_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_kizil_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_knossos_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\knossos_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_knossos_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_knossos_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_ur_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\ur_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_ur_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_ur_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_cashtal_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\cashtal_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_cashtal_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_cashtal_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_jericho_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\jericho_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_jericho_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_jericho_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_gobekli_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\gobekli_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_gobekli_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_gobekli_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_bassae_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\bassae_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_bassae_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_bassae_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_parthenon_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\parthenon_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_parthenon_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_parthenon_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_mausoleum_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\mausoleum_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_mausoleum_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_mausoleum_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_persepolis_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\persepolis_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_persepolis_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_persepolis_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_numantia_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\numantia_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_numantia_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_numantia_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_khorsabad_0",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\floors\\khorsabad_0.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_khorsabad_0.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_khorsabad_0.png",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "id": "pa_still_nin_lion",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\sprites\\nin_lion.png",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_nin_lion.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_nin_lion.png",
+      "w": 512,
+      "h": 271
+    },
+    {
+      "id": "pa_still_nin_lion_n",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\sprites\\nin_lion_n.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_nin_lion_n.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_nin_lion_n.png",
+      "w": 512,
+      "h": 271
+    },
+    {
+      "id": "pa_still_nin_lioness",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\sprites\\nin_lioness.png",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_nin_lioness.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_nin_lioness.png",
+      "w": 512,
+      "h": 234
+    },
+    {
+      "id": "pa_still_nin_lioness_n",
+      "kind": "still",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\tex\\sprites\\nin_lioness_n.jpg",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Art\\pa_still_nin_lioness_n.png",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Art/pa_still_nin_lioness_n.png",
+      "w": 512,
+      "h": 234
+    },
+    {
+      "id": "pa_sound_lyre_pluck",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\lyre_pluck.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_lyre_pluck.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_lyre_pluck.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_lyre_pluck_v1",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\lyre_pluck_v1.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_lyre_pluck_v1.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_lyre_pluck_v1.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_lyre_pluck_v2",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\lyre_pluck_v2.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_lyre_pluck_v2.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_lyre_pluck_v2.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_swing",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\swing.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_swing.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_swing.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_sling",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\sling.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_sling.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_sling.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_bow",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\bow.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_bow.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_bow.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_thunder",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\thunder.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_thunder.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_thunder.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_empty",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\empty.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_empty.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_empty.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_hurt",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\hurt.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_hurt.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_hurt.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_death",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\death.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_death.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_death.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_petrify",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\petrify.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_petrify.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_petrify.wav",
+      "rate": 44100,
+      "ch": 1
+    },
+    {
+      "id": "pa_sound_hit_flesh",
+      "kind": "sound",
+      "source": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\live\\assets\\sfx\\hit_flesh.wav",
+      "web_twin": "D:\\DPS Phaser Projects\\NoText VoiceTalent Jamference AI Game Jam Hack 3 2023-11-03\\ue5\\Content\\Polyasset\\ImportStaging\\Polyasset\\Audio\\pa_sound_hit_flesh.wav",
+      "house": "",
+      "ue_rel": "ImportStaging/Polyasset/Audio/pa_sound_hit_flesh.wav",
+      "rate": 44100,
+      "ch": 1
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <!-- ALTARCATION's C# module (v0.90): the bestiary register, browser-wasm, built by the PRIVATE SDK in D:\toolchains\dotnet
+       (never the system one on C:). tools/build_wasm.ps1 publishes it into live/polyitch/pkg-csharp/. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifier>browser-wasm</RuntimeIdentifier>
+    <OutputType>Exe</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- InvariantGlobalization would force a native relink (WasmBuildNative); the stock runtime carries ICU instead -->
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>full</TrimMode>
+    <CompressionEnabled>false</CompressionEnabled>
+    <!-- no native relink (emscripten): the stock runtime wasm is used; the relink failed inside the SDK pack (2026-11-04) -->
+    <WasmBuildNative>false</WasmBuildNative>
+    <WasmFingerprintAssets>false</WasmFingerprintAssets>
+    <Nullable>enable</Nullable>
+    <AssemblyName>altarcation</AssemblyName>
+    <RootNamespace>Altarcation</RootNamespace>
+  </PropertyGroup>
+</Project>
